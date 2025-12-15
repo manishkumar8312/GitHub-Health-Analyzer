@@ -1,0 +1,2512 @@
+[
+  {
+    "sha": "96d18217ed35410c22647e8a7dfe6c670e416d18",
+    "node_id": "C_kwDOPC4tQNoAKDk2ZDE4MjE3ZWQzNTQxMGMyMjY0N2U4YTdkZmU2YzY3MGU0MTZkMTg",
+    "commit": {
+      "author": {
+        "name": "Manish Kumar Sah",
+        "email": "143797883+manishkumar8312@users.noreply.github.com",
+        "date": "2025-11-15T16:50:56Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-11-15T16:50:56Z"
+      },
+      "message": "Update README.md",
+      "tree": {
+        "sha": "6c16037a751e8e47fac91121317c6d04ddffef17",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/trees/6c16037a751e8e47fac91121317c6d04ddffef17"
+      },
+      "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/commits/96d18217ed35410c22647e8a7dfe6c670e416d18",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJpGK9wCRC1aQ7uu5UhlAAAM/EQALAYaF5qauCTvSxH1YTXfoAN\nuKRNO/rIHBYhgEV5fzSGyBHklPPv+W8GSUUBEG1jlzQi/dvA+4648sJVFqB6HJmy\n9I0IZ9MhI5p0eefRSsbfOBLqQOymt1M9SdHmmL5869dHaz66aAGBWFG5bKLYVj+C\ngd8pp4mUgx4nAA9qHOFjkSSFoGjDDg21SqGNRzISfv0e+OHf5k1TexkU26fmaJZk\nNRZPv0Viqnug+gP1eT6xFFNBG0YBYMvWlXn2QEz+k8+q9f1a6+oc+oAvFeD7zI9k\n94+uwaRqzt55jLmxXx3WevrGwYxTk0bze5AVKcERnm0bLxZwoCTrQVSsghWNjYMe\nayZ5PbUb27nUUdfOQZNtFLk25O9uJXi4lgE+FQTUrXDfePRcI8lNH06v79WMMCbg\nPLki0v0DtfDqnJlC2fyOpktd1w/Kh0XZdTr2V+L1KAz8xkxZF+ISQoAkImgPu4tY\nHVHpbbhmlwlBVwDJCzNB2mWyAg7TvnJpAQtHwMnNUsnxUYoATELiAzzCgkQLeIEL\ngRc4nLZhopxnANeklPPCMzws4yW0ObDDBoYebJ0tiVAWfaE/dhETCLD34ufJZntK\neX8h32xlp8fU6k6yd82jK7K1UnRXpYBKAfbTpRG8GVRqIEbQZCzzqvKoqv8ziqeV\nJnfH5wDz6dPBrczho0BH\n=+H5t\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 6c16037a751e8e47fac91121317c6d04ddffef17\nparent a6783a125774270158c290e72514943057e336a5\nauthor Manish Kumar Sah <143797883+manishkumar8312@users.noreply.github.com> 1763225456 +0530\ncommitter GitHub <noreply@github.com> 1763225456 +0530\n\nUpdate README.md",
+        "verified_at": "2025-11-15T16:50:57Z"
+      }
+    },
+    "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/96d18217ed35410c22647e8a7dfe6c670e416d18",
+    "html_url": "https://github.com/manishkumar8312/QuickStay/commit/96d18217ed35410c22647e8a7dfe6c670e416d18",
+    "comments_url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/96d18217ed35410c22647e8a7dfe6c670e416d18/comments",
+    "author": {
+      "login": "manishkumar8312",
+      "id": 143797883,
+      "node_id": "U_kgDOCJIuew",
+      "avatar_url": "https://avatars.githubusercontent.com/u/143797883?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/manishkumar8312",
+      "html_url": "https://github.com/manishkumar8312",
+      "followers_url": "https://api.github.com/users/manishkumar8312/followers",
+      "following_url": "https://api.github.com/users/manishkumar8312/following{/other_user}",
+      "gists_url": "https://api.github.com/users/manishkumar8312/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/manishkumar8312/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/manishkumar8312/subscriptions",
+      "organizations_url": "https://api.github.com/users/manishkumar8312/orgs",
+      "repos_url": "https://api.github.com/users/manishkumar8312/repos",
+      "events_url": "https://api.github.com/users/manishkumar8312/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/manishkumar8312/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "a6783a125774270158c290e72514943057e336a5",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/a6783a125774270158c290e72514943057e336a5",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/a6783a125774270158c290e72514943057e336a5"
+      }
+    ]
+  },
+  {
+    "sha": "a6783a125774270158c290e72514943057e336a5",
+    "node_id": "C_kwDOPC4tQNoAKGE2NzgzYTEyNTc3NDI3MDE1OGMyOTBlNzI1MTQ5NDMwNTdlMzM2YTU",
+    "commit": {
+      "author": {
+        "name": "Manish Kumar Sah",
+        "email": "143797883+manishkumar8312@users.noreply.github.com",
+        "date": "2025-11-15T16:49:32Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-11-15T16:49:32Z"
+      },
+      "message": "Update README.md",
+      "tree": {
+        "sha": "af5a284c2d62bdbe939a402b4e65a8d92a965c8b",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/trees/af5a284c2d62bdbe939a402b4e65a8d92a965c8b"
+      },
+      "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/commits/a6783a125774270158c290e72514943057e336a5",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJpGK8cCRC1aQ7uu5UhlAAAhmMQAJ5kCgMI80e6Ko/XBJ79CvYA\nxWwh7nu1sRezUvEVmUigVRtFmzz9B/DwZb2vX7uVonkna6DCkdAUb6Masn9wGinT\nRDRsmJXEjFY3hkHBQLPetrcOXGXeDIo/jsZpLKIzLxrxbcT99uwHiUDgANP+OGzD\n/cvg8tUxVtNDXRTwemA55UV7c133k/oicjES/VOvRiTetf1fXpivFjAeMH8oSkm5\npYkSTxhzdajpH6sk8lbvWD+m5qqFK47/vqZOGpyI4HOWm9MH3PUJhUwLjEoec0zZ\nHct9MWgpOdbUwn3/Yb+5TnuCkrUimE1/kuCt8nIVYhQH2ARpTrP4En2V5jwVT2SF\n3uSQn9U/so5EHc89wV6SgtFSYHbdRFaAwDQJe8CLDRGPVIy5uny27m75ovphOAfR\nutnH8ki5JurTqIhQ7KiU0tUx4XA2P/GhA8JAx/lW60bKV8IKcBuvcs8YUKigtUxC\nipPGM5lypMlmdYXOWrsZQWPRBqiAbvkjd+mORD70D1oOtuu/MrCpeFh7Cswq0rHI\nuPWKTKHXojzPptEbgkj4T0hk/yw6i43VrbyOXoZcUoObyr1JdkZ/s6GoGyIiuX6z\nkw0/yYGHrpXB6Mmklyf0aTcWpUoI1uTr0tOfvIKIFobbO5h4M18sIb5SX5WvPAyE\nh58Y5u0TNFWKZKbnRzuH\n=EglJ\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree af5a284c2d62bdbe939a402b4e65a8d92a965c8b\nparent 5e60ab1302fc30a60aa9b7cd5be33544bc7d1b0f\nauthor Manish Kumar Sah <143797883+manishkumar8312@users.noreply.github.com> 1763225372 +0530\ncommitter GitHub <noreply@github.com> 1763225372 +0530\n\nUpdate README.md",
+        "verified_at": "2025-11-15T16:49:32Z"
+      }
+    },
+    "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/a6783a125774270158c290e72514943057e336a5",
+    "html_url": "https://github.com/manishkumar8312/QuickStay/commit/a6783a125774270158c290e72514943057e336a5",
+    "comments_url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/a6783a125774270158c290e72514943057e336a5/comments",
+    "author": {
+      "login": "manishkumar8312",
+      "id": 143797883,
+      "node_id": "U_kgDOCJIuew",
+      "avatar_url": "https://avatars.githubusercontent.com/u/143797883?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/manishkumar8312",
+      "html_url": "https://github.com/manishkumar8312",
+      "followers_url": "https://api.github.com/users/manishkumar8312/followers",
+      "following_url": "https://api.github.com/users/manishkumar8312/following{/other_user}",
+      "gists_url": "https://api.github.com/users/manishkumar8312/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/manishkumar8312/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/manishkumar8312/subscriptions",
+      "organizations_url": "https://api.github.com/users/manishkumar8312/orgs",
+      "repos_url": "https://api.github.com/users/manishkumar8312/repos",
+      "events_url": "https://api.github.com/users/manishkumar8312/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/manishkumar8312/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "5e60ab1302fc30a60aa9b7cd5be33544bc7d1b0f",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/5e60ab1302fc30a60aa9b7cd5be33544bc7d1b0f",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/5e60ab1302fc30a60aa9b7cd5be33544bc7d1b0f"
+      }
+    ]
+  },
+  {
+    "sha": "5e60ab1302fc30a60aa9b7cd5be33544bc7d1b0f",
+    "node_id": "C_kwDOPC4tQNoAKDVlNjBhYjEzMDJmYzMwYTYwYWE5YjdjZDViZTMzNTQ0YmM3ZDFiMGY",
+    "commit": {
+      "author": {
+        "name": "Manish Kumar Sah",
+        "email": "143797883+manishkumar8312@users.noreply.github.com",
+        "date": "2025-11-15T06:55:07Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-11-15T06:55:07Z"
+      },
+      "message": "Update README.md",
+      "tree": {
+        "sha": "42fe395704cb69cad23d91e90479163eaf00285e",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/trees/42fe395704cb69cad23d91e90479163eaf00285e"
+      },
+      "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/commits/5e60ab1302fc30a60aa9b7cd5be33544bc7d1b0f",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJpGCPLCRC1aQ7uu5UhlAAA3PAQAFvyGyJsV4A+vCL+GvyzKagY\nFaap9AUxM2FBTpgN7J7plq/qXmiJ48V0D4T/wPcv+6arRKQw+59W2qjQV0U+XkiX\n3DPAxXL19bJZoUODwMpoh/z3Ov13qVkrVjmpbBakyawGFD7Vn99ys0pBa9zuzH4c\nMPp1646hk4p6u2koBicqS18+3aLBmvHVYKN/euBiUmL/GEycRVfu4GezPENbmXE9\nN9U2yI86b2L7DY2w+5xtLlhK6HTCukfPMl2IkF9Zl/A9p+lUP+4QpjBHT0k+/OlV\nUxtWQxGWmOf35Cw5/Z4DsICX6bg2wQmORDEOLvNIxJjJHyP7QKjcPRg+IYC1d3T0\nnBos6V7U0xbpF9U2jehKoOFQxqPuByPY4TrsN3OoDYmAWJRM/CqMymgIS+vHJmin\nSiAwW5nPtcOH2k7F2W3lazDfYV3sRU+uRnIpd7iFTLAECO2rMAYCBxfXRZCyaQ6V\noQ/3yj2uhH3hWLmDT0dyenaVyQ+IJAwBjMcGFUh1hbTjG/X49jqHY6gOchNS7oDz\naNx3S6xN7dv1V8giVUxjyyMi17SxRHQm1bmP/83yg4rCNnJBmzalEn2KG5ep1+YA\n9ogmitwZopbCxucsNRi1VaDHdigcE9oxMp3xGdwrKmVZ46m6Ms3Gs/DKe3lGDPed\n8FUXG7Tb9Nv6dcglJWe6\n=Wtmn\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 42fe395704cb69cad23d91e90479163eaf00285e\nparent 36f63c5ad5fb71c965c5b46776214eb9f7bab4a5\nauthor Manish Kumar Sah <143797883+manishkumar8312@users.noreply.github.com> 1763189707 +0530\ncommitter GitHub <noreply@github.com> 1763189707 +0530\n\nUpdate README.md",
+        "verified_at": "2025-11-15T06:55:08Z"
+      }
+    },
+    "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/5e60ab1302fc30a60aa9b7cd5be33544bc7d1b0f",
+    "html_url": "https://github.com/manishkumar8312/QuickStay/commit/5e60ab1302fc30a60aa9b7cd5be33544bc7d1b0f",
+    "comments_url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/5e60ab1302fc30a60aa9b7cd5be33544bc7d1b0f/comments",
+    "author": {
+      "login": "manishkumar8312",
+      "id": 143797883,
+      "node_id": "U_kgDOCJIuew",
+      "avatar_url": "https://avatars.githubusercontent.com/u/143797883?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/manishkumar8312",
+      "html_url": "https://github.com/manishkumar8312",
+      "followers_url": "https://api.github.com/users/manishkumar8312/followers",
+      "following_url": "https://api.github.com/users/manishkumar8312/following{/other_user}",
+      "gists_url": "https://api.github.com/users/manishkumar8312/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/manishkumar8312/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/manishkumar8312/subscriptions",
+      "organizations_url": "https://api.github.com/users/manishkumar8312/orgs",
+      "repos_url": "https://api.github.com/users/manishkumar8312/repos",
+      "events_url": "https://api.github.com/users/manishkumar8312/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/manishkumar8312/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "36f63c5ad5fb71c965c5b46776214eb9f7bab4a5",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/36f63c5ad5fb71c965c5b46776214eb9f7bab4a5",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/36f63c5ad5fb71c965c5b46776214eb9f7bab4a5"
+      }
+    ]
+  },
+  {
+    "sha": "36f63c5ad5fb71c965c5b46776214eb9f7bab4a5",
+    "node_id": "C_kwDOPC4tQNoAKDM2ZjYzYzVhZDVmYjcxYzk2NWM1YjQ2Nzc2MjE0ZWI5ZjdiYWI0YTU",
+    "commit": {
+      "author": {
+        "name": "Manish Kumar Sah",
+        "email": "143797883+manishkumar8312@users.noreply.github.com",
+        "date": "2025-11-09T15:50:23Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-11-09T15:50:23Z"
+      },
+      "message": "Update README.md",
+      "tree": {
+        "sha": "de67ff6143722444f9f9a6d33ebc7451b98e4d82",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/trees/de67ff6143722444f9f9a6d33ebc7451b98e4d82"
+      },
+      "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/commits/36f63c5ad5fb71c965c5b46776214eb9f7bab4a5",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJpELhACRC1aQ7uu5UhlAAAnD8QAGlWM7fZ32DRxANTDn2FtD4H\nWDlH/S4A4CrRXoc2wj/VRcWQOYjbhzedLQlMtejma7mS0ILtzEYNsMztkT0RxjYl\ntCaO57XkXohrcEgpgWOdAyJ/ue5+aZnXfSAIWX3bkhJBxH8TcQzjVFux7JqHNwAU\n2Q85hRwyF4xaRY10mr1oCJasjtb+Iq+UICehY//LQ7rR1zU+xhnKOBTi9UqBRxzy\ni2/QLVXUH7LXLcLTDqtNOJs9gz1LfDedvVHBBF317psQnZY2k2Nz2grbCbI2oCb/\nt6c9y/H/qypsm9TEvsCKCEeFfHlsoPKGDLr/+Pc5P4Y7a7UqLYmOuaBZ6V9qEsCD\nMjEWs91xdTqCM5t6lqEsvAzcqaX366DoC81zpY6JhazbulC/we+OCPL/Tpx9kJyp\n63vKHV8V6YhFCeZuGtb1gbhEQ05sLahKCXS+l+2Npwwua72ziec1C85GtoI3fhBj\nmfUh7iBTsFLHUPRt7+tJXBpkOWR408BnCvgLPE3/F/EXAxVUq+5Ojye6876GGdl+\nfFuDBAOaON2Vfa5iiVm9KUeASB6lW/k4KSiAUw9frRGZfj5u5yUb9XWnSLuImLis\nS5On7NTh52jnLI4mB7PjONXw033a41G26AgUjA+buU6Htwxz0PDDbqNdpks98wy/\nmqeD8dQ6zKadRgcJ1MBQ\n=fhPU\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree de67ff6143722444f9f9a6d33ebc7451b98e4d82\nparent 381aec11ed698f3fa0a60ef4dbd396d9e8495bd4\nauthor Manish Kumar Sah <143797883+manishkumar8312@users.noreply.github.com> 1762703423 +0530\ncommitter GitHub <noreply@github.com> 1762703423 +0530\n\nUpdate README.md",
+        "verified_at": "2025-11-09T15:50:24Z"
+      }
+    },
+    "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/36f63c5ad5fb71c965c5b46776214eb9f7bab4a5",
+    "html_url": "https://github.com/manishkumar8312/QuickStay/commit/36f63c5ad5fb71c965c5b46776214eb9f7bab4a5",
+    "comments_url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/36f63c5ad5fb71c965c5b46776214eb9f7bab4a5/comments",
+    "author": {
+      "login": "manishkumar8312",
+      "id": 143797883,
+      "node_id": "U_kgDOCJIuew",
+      "avatar_url": "https://avatars.githubusercontent.com/u/143797883?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/manishkumar8312",
+      "html_url": "https://github.com/manishkumar8312",
+      "followers_url": "https://api.github.com/users/manishkumar8312/followers",
+      "following_url": "https://api.github.com/users/manishkumar8312/following{/other_user}",
+      "gists_url": "https://api.github.com/users/manishkumar8312/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/manishkumar8312/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/manishkumar8312/subscriptions",
+      "organizations_url": "https://api.github.com/users/manishkumar8312/orgs",
+      "repos_url": "https://api.github.com/users/manishkumar8312/repos",
+      "events_url": "https://api.github.com/users/manishkumar8312/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/manishkumar8312/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "381aec11ed698f3fa0a60ef4dbd396d9e8495bd4",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/381aec11ed698f3fa0a60ef4dbd396d9e8495bd4",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/381aec11ed698f3fa0a60ef4dbd396d9e8495bd4"
+      }
+    ]
+  },
+  {
+    "sha": "381aec11ed698f3fa0a60ef4dbd396d9e8495bd4",
+    "node_id": "C_kwDOPC4tQNoAKDM4MWFlYzExZWQ2OThmM2ZhMGE2MGVmNGRiZDM5NmQ5ZTg0OTViZDQ",
+    "commit": {
+      "author": {
+        "name": "Manish Kumar Sah",
+        "email": "143797883+manishkumar8312@users.noreply.github.com",
+        "date": "2025-10-23T16:00:30Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-10-23T16:00:30Z"
+      },
+      "message": "Update README.md",
+      "tree": {
+        "sha": "e2c3aa009d818564138873d390c3257ba25e0e21",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/trees/e2c3aa009d818564138873d390c3257ba25e0e21"
+      },
+      "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/commits/381aec11ed698f3fa0a60ef4dbd396d9e8495bd4",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJo+lEeCRC1aQ7uu5UhlAAAH8MQAAocsdQqj0pwKGmW3rkMmr/q\nZRCtdDPVPuxJWSzXL+XpJ9RnNeDYhzVEnRxpa9v63NmCxK7k7A0QpkPhNk1C9FpL\nRQGbbsXTc5iVXIa+hz8vVO4qLAIoHfsoOGWE/JfFlwu1vSWl3LV0tjQZMMsokl2r\n33PHjmztrUwymQJZRYSKUrrkHhMvEnh8DkCYaFMSv497TqQ9pI8yqdcYvYN8m++C\neASckWdX9/Fsra418aCdKlrVLRPJwoqToD7giylDL9rttgtN4vuEPT++luYnxIb6\nuxfuA2aGrxnqg/I1TkU4BL22/B9RtbgsK1/fOx3bz2rtJlPcg/vxoyxY6yQJuopb\nugQSDaiNjC0CLFKeovj3ywyjFYGsqgGRchAmYsHnmcSNJzXrn/vo/x9zldF7h8zf\nDGNLvPzPwDqsDdie5O4SH1qDvMwHcb//bLS2opWoXl2Wk+y5CC9bTrTAvJDZGM8Y\nr+NHucC8ngWrQxq1/oyrLGP0S8MEujp4mVVoqEsqUwjjpudZJbwuqOA+5vUpym1t\nZC+eGaO0xQTvLZgHcnVtXAotgD4AC0fv9mjqRmlgobzrDbOAWj9bb3Xr1/mxkHPs\nlHmBoaAQemLyFJiis+oNeqyCjKDNqcL6/zJ93tn8vivbQeJdrmNAOA0ju7soBG/E\nepjme6AIgsubDhhxssJQ\n=3b9o\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree e2c3aa009d818564138873d390c3257ba25e0e21\nparent e6176c95488d5600a4b9fccf4520c4358b52f960\nauthor Manish Kumar Sah <143797883+manishkumar8312@users.noreply.github.com> 1761235230 +0530\ncommitter GitHub <noreply@github.com> 1761235230 +0530\n\nUpdate README.md",
+        "verified_at": "2025-10-23T16:00:31Z"
+      }
+    },
+    "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/381aec11ed698f3fa0a60ef4dbd396d9e8495bd4",
+    "html_url": "https://github.com/manishkumar8312/QuickStay/commit/381aec11ed698f3fa0a60ef4dbd396d9e8495bd4",
+    "comments_url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/381aec11ed698f3fa0a60ef4dbd396d9e8495bd4/comments",
+    "author": {
+      "login": "manishkumar8312",
+      "id": 143797883,
+      "node_id": "U_kgDOCJIuew",
+      "avatar_url": "https://avatars.githubusercontent.com/u/143797883?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/manishkumar8312",
+      "html_url": "https://github.com/manishkumar8312",
+      "followers_url": "https://api.github.com/users/manishkumar8312/followers",
+      "following_url": "https://api.github.com/users/manishkumar8312/following{/other_user}",
+      "gists_url": "https://api.github.com/users/manishkumar8312/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/manishkumar8312/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/manishkumar8312/subscriptions",
+      "organizations_url": "https://api.github.com/users/manishkumar8312/orgs",
+      "repos_url": "https://api.github.com/users/manishkumar8312/repos",
+      "events_url": "https://api.github.com/users/manishkumar8312/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/manishkumar8312/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "e6176c95488d5600a4b9fccf4520c4358b52f960",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/e6176c95488d5600a4b9fccf4520c4358b52f960",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/e6176c95488d5600a4b9fccf4520c4358b52f960"
+      }
+    ]
+  },
+  {
+    "sha": "e6176c95488d5600a4b9fccf4520c4358b52f960",
+    "node_id": "C_kwDOPC4tQNoAKGU2MTc2Yzk1NDg4ZDU2MDBhNGI5ZmNjZjQ1MjBjNDM1OGI1MmY5NjA",
+    "commit": {
+      "author": {
+        "name": "Manish Kumar Sah",
+        "email": "143797883+manishkumar8312@users.noreply.github.com",
+        "date": "2025-10-20T19:37:48Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-10-20T19:37:48Z"
+      },
+      "message": "Update README.md",
+      "tree": {
+        "sha": "de67ff6143722444f9f9a6d33ebc7451b98e4d82",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/trees/de67ff6143722444f9f9a6d33ebc7451b98e4d82"
+      },
+      "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/commits/e6176c95488d5600a4b9fccf4520c4358b52f960",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJo9o+MCRC1aQ7uu5UhlAAAWKoQADb7uMscEH6O5ufysn94z0Fo\nUTMIixfA3ZGY+ZcC4fK0pVFSyiUAixDYiLHqnHDlLlySiiSLr66H3fqZlVEJjO94\njoWGJjlPfF8KITtdmeJFjDnMd2C/A2Q0B7GrMGHqu2pce7Zem4To5Q0mKKyqxX5g\nhGXHZq5OI4wOp7QYC+tFYqb01HTJ9G//SX5uLLFxK8I+yv8o/1Wjdq776HNFIprw\nYqyDsfycbeFBUJi4DrLvjdJbB9gq8dtZ9vqEyVYGlDmO+4FfQjvjuGwZf9AQKRqu\nxpGCBJ2WWKxj00gQxBNfnltn6nofOlgH5Poz9ychNp154dYlEMmXxz9emJ/Smg1A\nUtjqIfpsDncDiDuBcHn8HQqHGsbyFeuqfF5FKDhqCoup04SN4K7rny40yeXHAGdP\nbDIxZ1zRnD5Za7cjt431f5KghcHLLE+pqWy+ENJoZPIYzS+kcxZz49iNZ0Ldkheq\nGdBcaxiJvkkjlSuXMU8q0V9DEPlU2DX/JI4ApjW0c5kh+d3DahjIH0HzV9RWjrQP\n5dih7u+GOmASbGT3polQlkMCyctkGrvdcHBBNH7GJA0yjHl/fa1KT7IOXHH1JcBv\nmoQR7MAeJI24iJ2whpSynJel+JjMHZ8RAt831qS76zjRlHEVd/8HUzheOimmjYAp\nnT/W7LVmflCJ+dZC7QNA\n=MvFq\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree de67ff6143722444f9f9a6d33ebc7451b98e4d82\nparent 4a16f2e1083167f3f85057b3a21ab058c83e4332\nauthor Manish Kumar Sah <143797883+manishkumar8312@users.noreply.github.com> 1760989068 +0530\ncommitter GitHub <noreply@github.com> 1760989068 +0530\n\nUpdate README.md",
+        "verified_at": "2025-10-20T19:37:49Z"
+      }
+    },
+    "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/e6176c95488d5600a4b9fccf4520c4358b52f960",
+    "html_url": "https://github.com/manishkumar8312/QuickStay/commit/e6176c95488d5600a4b9fccf4520c4358b52f960",
+    "comments_url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/e6176c95488d5600a4b9fccf4520c4358b52f960/comments",
+    "author": {
+      "login": "manishkumar8312",
+      "id": 143797883,
+      "node_id": "U_kgDOCJIuew",
+      "avatar_url": "https://avatars.githubusercontent.com/u/143797883?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/manishkumar8312",
+      "html_url": "https://github.com/manishkumar8312",
+      "followers_url": "https://api.github.com/users/manishkumar8312/followers",
+      "following_url": "https://api.github.com/users/manishkumar8312/following{/other_user}",
+      "gists_url": "https://api.github.com/users/manishkumar8312/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/manishkumar8312/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/manishkumar8312/subscriptions",
+      "organizations_url": "https://api.github.com/users/manishkumar8312/orgs",
+      "repos_url": "https://api.github.com/users/manishkumar8312/repos",
+      "events_url": "https://api.github.com/users/manishkumar8312/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/manishkumar8312/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "4a16f2e1083167f3f85057b3a21ab058c83e4332",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/4a16f2e1083167f3f85057b3a21ab058c83e4332",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/4a16f2e1083167f3f85057b3a21ab058c83e4332"
+      }
+    ]
+  },
+  {
+    "sha": "4a16f2e1083167f3f85057b3a21ab058c83e4332",
+    "node_id": "C_kwDOPC4tQNoAKDRhMTZmMmUxMDgzMTY3ZjNmODUwNTdiM2EyMWFiMDU4YzgzZTQzMzI",
+    "commit": {
+      "author": {
+        "name": "Manish Kumar Sah",
+        "email": "143797883+manishkumar8312@users.noreply.github.com",
+        "date": "2025-10-19T17:15:28Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-10-19T17:15:28Z"
+      },
+      "message": "Merge pull request #44 from rozy754/payment-integration\n\nAdded Fully Working and Dynamicaaly Respomding Razorpay Payment Gateway Integration",
+      "tree": {
+        "sha": "de67ff6143722444f9f9a6d33ebc7451b98e4d82",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/trees/de67ff6143722444f9f9a6d33ebc7451b98e4d82"
+      },
+      "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/commits/4a16f2e1083167f3f85057b3a21ab058c83e4332",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJo9RywCRC1aQ7uu5UhlAAAp9IQAKLz8Mqs454Nk5FVU7OTOsiq\nZzMhZykvOwwGJ8ZE2ydCSfL8qGmkFnm6i1lyHZHo/y53Fp1snKG9bCWYKu1jvEoW\n+QcyAMIGcDhk4RywIoTgFcvO3RHG8F/ocUenkq6ndbPh/B6U/yco/pCCEHty2J20\nTf90dArQwkosGXvXLSJCkD7DRI2qK6WAQvgxPYrr+JBe7XJGzMaH2MC8LZNHl7PP\nMafVOGaFCBTSMDJi4zpJFc2KBiZp5ypEwH3zbAYoHAgLiVDUOGKt+UMn93BKTsd/\nhROmkG4NLEATvzfhHfW3BdIm78RbmsGs9UXE2ciNeV999rS+xrQnhZEvSdOnlI4M\nKFIpV0P6I9J8mwiUpfcYYf76tPDMuDqnVV9ixDCVHeWo+WxrtRfdhJRVrf0SJ9df\nPzhMWGM+a3NCiHvHrfm0X1d1R8t5B4JXWHDJmbxJLJmCCEb4YGGjmxy5giE4XQWa\n00bg+3AMTIlwxaRGoPLMvnZQh7y/9VH/7SjQBIWpsSYxqospTe3agp3kia/A57ZX\nbM6wa6ueirl2hYBbtitOnjyCE57uuIvXJAzNcLMB+IOD8xOWnSs+cznrZNzLX3qZ\n1oU0jr5AWUt16swcQWYf/AshkCM9zJ0A78Z98XKiRArRjO4KDsUTqZmteAIku34G\nK8O2LaXvVkBQCWNwUlls\n=4x+k\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree de67ff6143722444f9f9a6d33ebc7451b98e4d82\nparent 9178daf2f48f7831bf04484ae2395bfb2f1be1f7\nparent e6f22ccc67fdd4f3ba085a2a78955a316a8598ad\nauthor Manish Kumar Sah <143797883+manishkumar8312@users.noreply.github.com> 1760894128 +0530\ncommitter GitHub <noreply@github.com> 1760894128 +0530\n\nMerge pull request #44 from rozy754/payment-integration\n\nAdded Fully Working and Dynamicaaly Respomding Razorpay Payment Gateway Integration",
+        "verified_at": "2025-10-19T17:15:29Z"
+      }
+    },
+    "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/4a16f2e1083167f3f85057b3a21ab058c83e4332",
+    "html_url": "https://github.com/manishkumar8312/QuickStay/commit/4a16f2e1083167f3f85057b3a21ab058c83e4332",
+    "comments_url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/4a16f2e1083167f3f85057b3a21ab058c83e4332/comments",
+    "author": {
+      "login": "manishkumar8312",
+      "id": 143797883,
+      "node_id": "U_kgDOCJIuew",
+      "avatar_url": "https://avatars.githubusercontent.com/u/143797883?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/manishkumar8312",
+      "html_url": "https://github.com/manishkumar8312",
+      "followers_url": "https://api.github.com/users/manishkumar8312/followers",
+      "following_url": "https://api.github.com/users/manishkumar8312/following{/other_user}",
+      "gists_url": "https://api.github.com/users/manishkumar8312/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/manishkumar8312/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/manishkumar8312/subscriptions",
+      "organizations_url": "https://api.github.com/users/manishkumar8312/orgs",
+      "repos_url": "https://api.github.com/users/manishkumar8312/repos",
+      "events_url": "https://api.github.com/users/manishkumar8312/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/manishkumar8312/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "9178daf2f48f7831bf04484ae2395bfb2f1be1f7",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/9178daf2f48f7831bf04484ae2395bfb2f1be1f7",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/9178daf2f48f7831bf04484ae2395bfb2f1be1f7"
+      },
+      {
+        "sha": "e6f22ccc67fdd4f3ba085a2a78955a316a8598ad",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/e6f22ccc67fdd4f3ba085a2a78955a316a8598ad",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/e6f22ccc67fdd4f3ba085a2a78955a316a8598ad"
+      }
+    ]
+  },
+  {
+    "sha": "e6f22ccc67fdd4f3ba085a2a78955a316a8598ad",
+    "node_id": "C_kwDOPC4tQNoAKGU2ZjIyY2NjNjdmZGQ0ZjNiYTA4NWEyYTc4OTU1YTMxNmE4NTk4YWQ",
+    "commit": {
+      "author": {
+        "name": "Manish Kumar Sah",
+        "email": "143797883+manishkumar8312@users.noreply.github.com",
+        "date": "2025-10-19T17:15:17Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-10-19T17:15:17Z"
+      },
+      "message": "Merge branch 'main' into payment-integration",
+      "tree": {
+        "sha": "de67ff6143722444f9f9a6d33ebc7451b98e4d82",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/trees/de67ff6143722444f9f9a6d33ebc7451b98e4d82"
+      },
+      "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/commits/e6f22ccc67fdd4f3ba085a2a78955a316a8598ad",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJo9RylCRC1aQ7uu5UhlAAAOSAQACJg7VYDmfeYXtnouoeomAOQ\nsmR2bhQG3p/MFBx6156muNdsVjmqOX3bja3ubdc2fNZqbAio1WFf4ji66Q3rk5cM\nm9nkJN/KHun6C+XYbUm2VHlV+hsVLwpicU+sP46zQcvoxSI6vydM9ZV+yKi+LZEi\n3aMi09vIbTGDjn1ElKINf9+x0rckUGpZEw0vxdNTnPgM/3jNaK0nv5swg0NDQ2x/\nSBzYAgNifk8ajwIoyMATbOMhy6sFBaxO+YHN/kUZkUJwMdN6oeRtrG4zGB4ffVZ5\nhdMBiLZ4xd7LTSLT62OA7DSgj8+9RGxTQ4PG0bO49W1QD5pB6cS2opCWNNRxa/Cm\n3CuRSrdubYLtsfCOmGFcG9//h2JNiZ4Uw8i1Thg1qzmpAxTvpyei99LaIbUxv0/a\n3se6HNglTNqWx9vWnMLjenlZXLbyf46wdfoDGpvn10+YCDnN1Hdv2hVuczEitv6W\nLOb/+Z2zCqW0PfOidVqX2zESlhmo6rwLuRIlvH2pgZdoHCEwEpYv43Snqb53QXoY\nvRGONzwnduhM4iQty/Z4oli38hH+UlFIJZ7cRD7l6zeSHFZ99/BNJiX1WzHY/y3b\nlqr7fJML5SGGRrMvIHoaMubrARL+jW9gvRrdiGUZz2AOsjIzbIjh7Ju2tpuyWnqn\nmsKhkCI2Oqs0UlUWBsb7\n=tbFu\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree de67ff6143722444f9f9a6d33ebc7451b98e4d82\nparent d280724b2efb5d69e71b15b506e75041280a4f0a\nparent 9178daf2f48f7831bf04484ae2395bfb2f1be1f7\nauthor Manish Kumar Sah <143797883+manishkumar8312@users.noreply.github.com> 1760894117 +0530\ncommitter GitHub <noreply@github.com> 1760894117 +0530\n\nMerge branch 'main' into payment-integration",
+        "verified_at": "2025-10-19T17:15:18Z"
+      }
+    },
+    "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/e6f22ccc67fdd4f3ba085a2a78955a316a8598ad",
+    "html_url": "https://github.com/manishkumar8312/QuickStay/commit/e6f22ccc67fdd4f3ba085a2a78955a316a8598ad",
+    "comments_url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/e6f22ccc67fdd4f3ba085a2a78955a316a8598ad/comments",
+    "author": {
+      "login": "manishkumar8312",
+      "id": 143797883,
+      "node_id": "U_kgDOCJIuew",
+      "avatar_url": "https://avatars.githubusercontent.com/u/143797883?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/manishkumar8312",
+      "html_url": "https://github.com/manishkumar8312",
+      "followers_url": "https://api.github.com/users/manishkumar8312/followers",
+      "following_url": "https://api.github.com/users/manishkumar8312/following{/other_user}",
+      "gists_url": "https://api.github.com/users/manishkumar8312/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/manishkumar8312/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/manishkumar8312/subscriptions",
+      "organizations_url": "https://api.github.com/users/manishkumar8312/orgs",
+      "repos_url": "https://api.github.com/users/manishkumar8312/repos",
+      "events_url": "https://api.github.com/users/manishkumar8312/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/manishkumar8312/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "d280724b2efb5d69e71b15b506e75041280a4f0a",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/d280724b2efb5d69e71b15b506e75041280a4f0a",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/d280724b2efb5d69e71b15b506e75041280a4f0a"
+      },
+      {
+        "sha": "9178daf2f48f7831bf04484ae2395bfb2f1be1f7",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/9178daf2f48f7831bf04484ae2395bfb2f1be1f7",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/9178daf2f48f7831bf04484ae2395bfb2f1be1f7"
+      }
+    ]
+  },
+  {
+    "sha": "9178daf2f48f7831bf04484ae2395bfb2f1be1f7",
+    "node_id": "C_kwDOPC4tQNoAKDkxNzhkYWYyZjQ4Zjc4MzFiZjA0NDg0YWUyMzk1YmZiMmYxYmUxZjc",
+    "commit": {
+      "author": {
+        "name": "Manish Kumar Sah",
+        "email": "143797883+manishkumar8312@users.noreply.github.com",
+        "date": "2025-10-19T16:15:42Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-10-19T16:15:42Z"
+      },
+      "message": "Merge pull request #43 from rozy754/main\n\nIntegrate Clerk authentication with custom user data storage in database",
+      "tree": {
+        "sha": "6c0ace22dce83ab9e72a5ba14c4aef6f7d4caf26",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/trees/6c0ace22dce83ab9e72a5ba14c4aef6f7d4caf26"
+      },
+      "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/commits/9178daf2f48f7831bf04484ae2395bfb2f1be1f7",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJo9Q6uCRC1aQ7uu5UhlAAA7/QQACL6VjSwGt4/cgZ6a1hDJoOI\nrcHE2QsM8PBXce02zUTLtOGGqoJ6/kJPQ3rJum36rk7yIVbbgxSu8bOWfnyq+8+L\nBMh/eOD5iCWL008tzPtJrxPWoDUMeoRb1SvXxBi+DDXZxAQU4S6phsAahhB7Cz7o\niLm8v4hHDWGuUXi6BiLm/Pv3Wqkt4T4OsQqY0ArCN/5qwvFh/z2C0zVz8p0+0GAq\nQ3J1ftFDb30vZdCTNGtXCNeNeFbVjTIomoOOsRzr2GADYEv6E92GMuK9FCIfRghT\nHjHUxcIZ3NDbq2taH1NsiUbJAP1IA4t7d0LPfgn8Icof4/VGUnfwg2lyMjFzRQsf\n+ArZivsafKwHHms+7Nd4bDsg1nARkYPdV3aCpUDFHv/CM4r51lthYdEfZOHC4ZAS\nyHvd3gONE6e33f69mZ4Hg5C7mDx2eH4IudXnKkjRlmtC1irKHXY2T/t5qHNK3yqt\notLZbmuL0rqu9Vls9Q1l5citsOhVD1pbFpUzbIfjbky/jMuOwiMSKxEo1P+M5yro\ni8lUckeYIXmfHJM255kK9BJJk2eInVbL0xhuTp62dqDGqnv/D26SUspGNGROWPMN\notzUgovY+g7bPwlzpTGvGndiV95RVGsNNmjqAkiaMQAI8q/RcG2jeoTvbznupBJF\nbSkWzS10swyBsJZu5zfD\n=bBRb\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 6c0ace22dce83ab9e72a5ba14c4aef6f7d4caf26\nparent 377958330c4b664d9c868070d1b3b0093b3dd5a2\nparent 0c1e287cdd033e2a1fd59e3a6fe086d4f77b0d0d\nauthor Manish Kumar Sah <143797883+manishkumar8312@users.noreply.github.com> 1760890542 +0530\ncommitter GitHub <noreply@github.com> 1760890542 +0530\n\nMerge pull request #43 from rozy754/main\n\nIntegrate Clerk authentication with custom user data storage in database",
+        "verified_at": "2025-10-19T16:15:43Z"
+      }
+    },
+    "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/9178daf2f48f7831bf04484ae2395bfb2f1be1f7",
+    "html_url": "https://github.com/manishkumar8312/QuickStay/commit/9178daf2f48f7831bf04484ae2395bfb2f1be1f7",
+    "comments_url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/9178daf2f48f7831bf04484ae2395bfb2f1be1f7/comments",
+    "author": {
+      "login": "manishkumar8312",
+      "id": 143797883,
+      "node_id": "U_kgDOCJIuew",
+      "avatar_url": "https://avatars.githubusercontent.com/u/143797883?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/manishkumar8312",
+      "html_url": "https://github.com/manishkumar8312",
+      "followers_url": "https://api.github.com/users/manishkumar8312/followers",
+      "following_url": "https://api.github.com/users/manishkumar8312/following{/other_user}",
+      "gists_url": "https://api.github.com/users/manishkumar8312/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/manishkumar8312/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/manishkumar8312/subscriptions",
+      "organizations_url": "https://api.github.com/users/manishkumar8312/orgs",
+      "repos_url": "https://api.github.com/users/manishkumar8312/repos",
+      "events_url": "https://api.github.com/users/manishkumar8312/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/manishkumar8312/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "377958330c4b664d9c868070d1b3b0093b3dd5a2",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/377958330c4b664d9c868070d1b3b0093b3dd5a2",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/377958330c4b664d9c868070d1b3b0093b3dd5a2"
+      },
+      {
+        "sha": "0c1e287cdd033e2a1fd59e3a6fe086d4f77b0d0d",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/0c1e287cdd033e2a1fd59e3a6fe086d4f77b0d0d",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/0c1e287cdd033e2a1fd59e3a6fe086d4f77b0d0d"
+      }
+    ]
+  },
+  {
+    "sha": "d280724b2efb5d69e71b15b506e75041280a4f0a",
+    "node_id": "C_kwDOPC4tQNoAKGQyODA3MjRiMmVmYjVkNjllNzFiMTViNTA2ZTc1MDQxMjgwYTRmMGE",
+    "commit": {
+      "author": {
+        "name": "Rozy koranga",
+        "email": "Rozykoranga@gmail.com",
+        "date": "2025-10-19T05:44:16Z"
+      },
+      "committer": {
+        "name": "Rozy koranga",
+        "email": "Rozykoranga@gmail.com",
+        "date": "2025-10-19T05:44:16Z"
+      },
+      "message": "Added fully functional Razorpay payment gateway integration",
+      "tree": {
+        "sha": "de67ff6143722444f9f9a6d33ebc7451b98e4d82",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/trees/de67ff6143722444f9f9a6d33ebc7451b98e4d82"
+      },
+      "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/commits/d280724b2efb5d69e71b15b506e75041280a4f0a",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/d280724b2efb5d69e71b15b506e75041280a4f0a",
+    "html_url": "https://github.com/manishkumar8312/QuickStay/commit/d280724b2efb5d69e71b15b506e75041280a4f0a",
+    "comments_url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/d280724b2efb5d69e71b15b506e75041280a4f0a/comments",
+    "author": {
+      "login": "rozy754",
+      "id": 148679172,
+      "node_id": "U_kgDOCNyqBA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/148679172?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rozy754",
+      "html_url": "https://github.com/rozy754",
+      "followers_url": "https://api.github.com/users/rozy754/followers",
+      "following_url": "https://api.github.com/users/rozy754/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rozy754/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rozy754/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rozy754/subscriptions",
+      "organizations_url": "https://api.github.com/users/rozy754/orgs",
+      "repos_url": "https://api.github.com/users/rozy754/repos",
+      "events_url": "https://api.github.com/users/rozy754/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rozy754/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "rozy754",
+      "id": 148679172,
+      "node_id": "U_kgDOCNyqBA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/148679172?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rozy754",
+      "html_url": "https://github.com/rozy754",
+      "followers_url": "https://api.github.com/users/rozy754/followers",
+      "following_url": "https://api.github.com/users/rozy754/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rozy754/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rozy754/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rozy754/subscriptions",
+      "organizations_url": "https://api.github.com/users/rozy754/orgs",
+      "repos_url": "https://api.github.com/users/rozy754/repos",
+      "events_url": "https://api.github.com/users/rozy754/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rozy754/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "ed554aadc1c1f2cb5b764470b1bd100fd879f61f",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/ed554aadc1c1f2cb5b764470b1bd100fd879f61f",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/ed554aadc1c1f2cb5b764470b1bd100fd879f61f"
+      }
+    ]
+  },
+  {
+    "sha": "ed554aadc1c1f2cb5b764470b1bd100fd879f61f",
+    "node_id": "C_kwDOPC4tQNoAKGVkNTU0YWFkYzFjMWYyY2I1Yjc2NDQ3MGIxYmQxMDBmZDg3OWY2MWY",
+    "commit": {
+      "author": {
+        "name": "Rozy Koranga",
+        "email": "148679172+rozy754@users.noreply.github.com",
+        "date": "2025-10-18T21:39:43Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-10-18T21:39:43Z"
+      },
+      "message": "Merge branch 'manishkumar8312:main' into main",
+      "tree": {
+        "sha": "6c0ace22dce83ab9e72a5ba14c4aef6f7d4caf26",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/trees/6c0ace22dce83ab9e72a5ba14c4aef6f7d4caf26"
+      },
+      "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/commits/ed554aadc1c1f2cb5b764470b1bd100fd879f61f",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJo9AkfCRC1aQ7uu5UhlAAARIMQAFkgUU8Oi9m3KynUV7I+kOv0\nvNmz1ABeHsU+QB+WSwtQWFs94sVr2CRlyDil28hOrWC+SwDgXv6HCKeCStt1tiz9\nXfzQSDNAYiEFv4RqS6TA9aJbzA/Hhm2q0Yjt8+k/6tBDpl7HgFY9L6G0/7ATTiSS\nBpu27bbu9Qh8qqo7Xc6cQe1epJDv55mJMwrFhy/JwQnsyLZ0PEiLTTvRXMew1e7a\nA34pihpb5k7OrSOpgLjmf/ZN7zaXGc3BeLHL1QSg3YaUMASSB8CpGu2xL7CsYkWn\ngEgkDIu5ih63lkEsQkCI6FOyW+cuawAZHyDSxK091mRvjboa0n63JShtDhrElLsa\nPUbzh86si/MYBbIKPuoIT0RsPTiDWZq3DsEPOu91I01Uwco/9MPZRC/GBFk32Hn+\nU7BuuAGG1yBL6YuyAZ8cttyApYAl13waFez6tn+lF/5GSnjUax1e2bq2q4IOZ5Df\nqECdQxkQ3bNSEZYj0wP7GOX608zStN5UpB4jvNh6ps0upNUEExdgPgHPRbh8ta8r\ncsipJ4sgS0CXBtbvHC7PHli6YigYO1nC9/5ijUFvIWzgv/dPmyKOC0HX2T2tBLLK\nRNxZtMBXZYjbeEZA0/S2HQhlVAB/uxUvY10Y7qeO5kuvARkoUU1jmPQEUT+qUXl0\nUCi8f6Rs/9Siaop+2Qu/\n=yEH8\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 6c0ace22dce83ab9e72a5ba14c4aef6f7d4caf26\nparent 0c1e287cdd033e2a1fd59e3a6fe086d4f77b0d0d\nparent 377958330c4b664d9c868070d1b3b0093b3dd5a2\nauthor Rozy Koranga <148679172+rozy754@users.noreply.github.com> 1760823583 +0530\ncommitter GitHub <noreply@github.com> 1760823583 +0530\n\nMerge branch 'manishkumar8312:main' into main\n",
+        "verified_at": "2025-10-18T21:39:53Z"
+      }
+    },
+    "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/ed554aadc1c1f2cb5b764470b1bd100fd879f61f",
+    "html_url": "https://github.com/manishkumar8312/QuickStay/commit/ed554aadc1c1f2cb5b764470b1bd100fd879f61f",
+    "comments_url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/ed554aadc1c1f2cb5b764470b1bd100fd879f61f/comments",
+    "author": {
+      "login": "rozy754",
+      "id": 148679172,
+      "node_id": "U_kgDOCNyqBA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/148679172?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rozy754",
+      "html_url": "https://github.com/rozy754",
+      "followers_url": "https://api.github.com/users/rozy754/followers",
+      "following_url": "https://api.github.com/users/rozy754/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rozy754/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rozy754/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rozy754/subscriptions",
+      "organizations_url": "https://api.github.com/users/rozy754/orgs",
+      "repos_url": "https://api.github.com/users/rozy754/repos",
+      "events_url": "https://api.github.com/users/rozy754/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rozy754/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "0c1e287cdd033e2a1fd59e3a6fe086d4f77b0d0d",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/0c1e287cdd033e2a1fd59e3a6fe086d4f77b0d0d",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/0c1e287cdd033e2a1fd59e3a6fe086d4f77b0d0d"
+      },
+      {
+        "sha": "377958330c4b664d9c868070d1b3b0093b3dd5a2",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/377958330c4b664d9c868070d1b3b0093b3dd5a2",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/377958330c4b664d9c868070d1b3b0093b3dd5a2"
+      }
+    ]
+  },
+  {
+    "sha": "0c1e287cdd033e2a1fd59e3a6fe086d4f77b0d0d",
+    "node_id": "C_kwDOPC4tQNoAKDBjMWUyODdjZGQwMzNlMmExZmQ1OWUzYTZmZTA4NmQ0Zjc3YjBkMGQ",
+    "commit": {
+      "author": {
+        "name": "Rozy koranga",
+        "email": "Rozykoranga@gmail.com",
+        "date": "2025-10-18T21:34:37Z"
+      },
+      "committer": {
+        "name": "Rozy koranga",
+        "email": "Rozykoranga@gmail.com",
+        "date": "2025-10-18T21:34:37Z"
+      },
+      "message": "MAJOR BACKEND UPDATE - connected mongodb with clerk",
+      "tree": {
+        "sha": "81430755bb66146f2f066e3e52d18dee15bc0178",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/trees/81430755bb66146f2f066e3e52d18dee15bc0178"
+      },
+      "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/commits/0c1e287cdd033e2a1fd59e3a6fe086d4f77b0d0d",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/0c1e287cdd033e2a1fd59e3a6fe086d4f77b0d0d",
+    "html_url": "https://github.com/manishkumar8312/QuickStay/commit/0c1e287cdd033e2a1fd59e3a6fe086d4f77b0d0d",
+    "comments_url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/0c1e287cdd033e2a1fd59e3a6fe086d4f77b0d0d/comments",
+    "author": {
+      "login": "rozy754",
+      "id": 148679172,
+      "node_id": "U_kgDOCNyqBA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/148679172?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rozy754",
+      "html_url": "https://github.com/rozy754",
+      "followers_url": "https://api.github.com/users/rozy754/followers",
+      "following_url": "https://api.github.com/users/rozy754/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rozy754/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rozy754/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rozy754/subscriptions",
+      "organizations_url": "https://api.github.com/users/rozy754/orgs",
+      "repos_url": "https://api.github.com/users/rozy754/repos",
+      "events_url": "https://api.github.com/users/rozy754/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rozy754/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "rozy754",
+      "id": 148679172,
+      "node_id": "U_kgDOCNyqBA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/148679172?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rozy754",
+      "html_url": "https://github.com/rozy754",
+      "followers_url": "https://api.github.com/users/rozy754/followers",
+      "following_url": "https://api.github.com/users/rozy754/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rozy754/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rozy754/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rozy754/subscriptions",
+      "organizations_url": "https://api.github.com/users/rozy754/orgs",
+      "repos_url": "https://api.github.com/users/rozy754/repos",
+      "events_url": "https://api.github.com/users/rozy754/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rozy754/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "7d1376c4590bc425b61f4570f5328ce35267987a",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/7d1376c4590bc425b61f4570f5328ce35267987a",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/7d1376c4590bc425b61f4570f5328ce35267987a"
+      }
+    ]
+  },
+  {
+    "sha": "377958330c4b664d9c868070d1b3b0093b3dd5a2",
+    "node_id": "C_kwDOPC4tQNoAKDM3Nzk1ODMzMGM0YjY2NGQ5Yzg2ODA3MGQxYjNiMDA5M2IzZGQ1YTI",
+    "commit": {
+      "author": {
+        "name": "Manish Kumar Sah",
+        "email": "143797883+manishkumar8312@users.noreply.github.com",
+        "date": "2025-10-18T13:24:00Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-10-18T13:24:00Z"
+      },
+      "message": "Update README.md",
+      "tree": {
+        "sha": "a44947550fbb79f96c9a0663442236c2988861fd",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/trees/a44947550fbb79f96c9a0663442236c2988861fd"
+      },
+      "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/commits/377958330c4b664d9c868070d1b3b0093b3dd5a2",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJo85TwCRC1aQ7uu5UhlAAAk2gQAAcpfnmdwgFGSBzkzL/ibdKg\nv8/4qoPdeJjSedEzLqVRMAtfO4gN1Ahs+HoyhQVjK3n3yWcULXqNDW6Pb/3eMnQ5\nW7MSx3lz2NMK7lLkpGorAoANujiWGltbzRn+q0+wKLBMlkuOioehSFjoWnvJSeTL\nGPHSMYWZE+0eM2uvxcbgroYu22wCtsK+RhIdxnRNYUpJiAY7JQwb7do5Y53e1fbX\n+cqR+ezuF+3iTWcurzoVWkckD80ThpmyABXcm0vVxmSd1VKoYS0srGY9UwzN9M4y\n9vI6FlAHLyOhHlzfyu36T4EGBffgVilVNAYWXTdktx+8tFMGCQ07d/VPSUUsn218\nGBNlzPlluLiDyB9T6+S0pOjorw6GcQRwRE9+0xqo4h1xw0Sv6Dr4y7d9B4yBtprw\nRyT1vZY9LDTzwK+FKqOQL3NMrRo34W16zBWb/1LvIvfTk28DYG5ljBatjT/b8PQL\nTfUHUKRYiHUDMhn9FOI648k3LvzNH6FlctQiHif1m7aeEwcO+seE+F5ho+BBpJwD\nDedjvoLlrQ/ZWAf7+9rAcl1xWfS6p7ln6tWJgvO1lfdT2dwKDma9fpz3BFfBIJ0i\npVr5PgNbpa4IzycgREUaV4Vv1RIV9f45fKffoKwv3dbnX4/f36GgmNRVqe4ZM/aj\nE6lX12quD6h2KstpvlC7\n=08CU\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree a44947550fbb79f96c9a0663442236c2988861fd\nparent 10157e51f0ba66c76d94b6e68c93adc8c2596c35\nauthor Manish Kumar Sah <143797883+manishkumar8312@users.noreply.github.com> 1760793840 +0530\ncommitter GitHub <noreply@github.com> 1760793840 +0530\n\nUpdate README.md",
+        "verified_at": "2025-10-18T13:24:01Z"
+      }
+    },
+    "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/377958330c4b664d9c868070d1b3b0093b3dd5a2",
+    "html_url": "https://github.com/manishkumar8312/QuickStay/commit/377958330c4b664d9c868070d1b3b0093b3dd5a2",
+    "comments_url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/377958330c4b664d9c868070d1b3b0093b3dd5a2/comments",
+    "author": {
+      "login": "manishkumar8312",
+      "id": 143797883,
+      "node_id": "U_kgDOCJIuew",
+      "avatar_url": "https://avatars.githubusercontent.com/u/143797883?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/manishkumar8312",
+      "html_url": "https://github.com/manishkumar8312",
+      "followers_url": "https://api.github.com/users/manishkumar8312/followers",
+      "following_url": "https://api.github.com/users/manishkumar8312/following{/other_user}",
+      "gists_url": "https://api.github.com/users/manishkumar8312/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/manishkumar8312/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/manishkumar8312/subscriptions",
+      "organizations_url": "https://api.github.com/users/manishkumar8312/orgs",
+      "repos_url": "https://api.github.com/users/manishkumar8312/repos",
+      "events_url": "https://api.github.com/users/manishkumar8312/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/manishkumar8312/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "10157e51f0ba66c76d94b6e68c93adc8c2596c35",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/10157e51f0ba66c76d94b6e68c93adc8c2596c35",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/10157e51f0ba66c76d94b6e68c93adc8c2596c35"
+      }
+    ]
+  },
+  {
+    "sha": "10157e51f0ba66c76d94b6e68c93adc8c2596c35",
+    "node_id": "C_kwDOPC4tQNoAKDEwMTU3ZTUxZjBiYTY2Yzc2ZDk0YjZlNjhjOTNhZGM4YzI1OTZjMzU",
+    "commit": {
+      "author": {
+        "name": "Manish Kumar Sah",
+        "email": "143797883+manishkumar8312@users.noreply.github.com",
+        "date": "2025-10-16T18:12:46Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-10-16T18:12:46Z"
+      },
+      "message": "Merge pull request #39 from rozy754/main\n\nCorrected crucial synchronization error in theme",
+      "tree": {
+        "sha": "187acaacab310d5086d84986c52acf7db55f7bc9",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/trees/187acaacab310d5086d84986c52acf7db55f7bc9"
+      },
+      "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/commits/10157e51f0ba66c76d94b6e68c93adc8c2596c35",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJo8TWeCRC1aQ7uu5UhlAAAtocQAK4tpAelyy+xGgA8H4rcJf+r\nEMhKqxwXFwqRLEKCMUc+ZeWqBQS4Gvu4fvXqSWZoV6uS0bRh4L+l1UIYmrqrgXbD\n5vpdJsod3zGURb++DMh4xMltZJ/0rFjXUJgJu9/DPpwvlHg/kv5xBXHgUe3J8eiE\nXDXqGct6O63j4IAIi9AwgwzXRrYr7fKqcwyvQdr/PbzCJakfeL8oE0LmzcZCcm+g\nnTv8Rp7frfaNbg8Sw1S+4DzFqd42S3pDSUmGzM4PLW4vIPh5/1jdirssSajfVspQ\nMzcdIP7llD/qHNsuFCle45EbW+nTjFUVW7mTPtgP4t6xzmjPpZm4jUWhPL8caDS2\nh2GXBEkDO2uEbYB8h+YB2tA3tHfENY+ruoSbseMj1/+AHnojRwJwdBB7Z4RW7G4z\nwRuyaUTh9vWKWwU4m6QTR90D8FBZkcfqvCd2PsHkmwkbOPFP9R5Sp3gE7VzPj9SN\nRz4rJaIW7DEND7x+RNKh8VVezfRVIEyT8G6LpzxMiizETxEoTPEYJt8DWwm+gPeB\n3JYb5jAyg91GCLNubhnvdk6tXbl94nTx3onqXM9P19LpxhHHjfEu3/JgO9vOzm25\nnqj/T5IBzlYP3SEfdUgPLRs8U13+nrEQvJFX40RwXPZYLw+0wvo4WJ/6Mux4JNG1\nK4OgcXfHbaGc0Iz3VX2h\n=a0dS\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 187acaacab310d5086d84986c52acf7db55f7bc9\nparent 751ebcd1504409827490fe726aa2d5fa52e05ed7\nparent 7d1376c4590bc425b61f4570f5328ce35267987a\nauthor Manish Kumar Sah <143797883+manishkumar8312@users.noreply.github.com> 1760638366 +0530\ncommitter GitHub <noreply@github.com> 1760638366 +0530\n\nMerge pull request #39 from rozy754/main\n\nCorrected crucial synchronization error in theme ",
+        "verified_at": "2025-10-16T18:12:47Z"
+      }
+    },
+    "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/10157e51f0ba66c76d94b6e68c93adc8c2596c35",
+    "html_url": "https://github.com/manishkumar8312/QuickStay/commit/10157e51f0ba66c76d94b6e68c93adc8c2596c35",
+    "comments_url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/10157e51f0ba66c76d94b6e68c93adc8c2596c35/comments",
+    "author": {
+      "login": "manishkumar8312",
+      "id": 143797883,
+      "node_id": "U_kgDOCJIuew",
+      "avatar_url": "https://avatars.githubusercontent.com/u/143797883?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/manishkumar8312",
+      "html_url": "https://github.com/manishkumar8312",
+      "followers_url": "https://api.github.com/users/manishkumar8312/followers",
+      "following_url": "https://api.github.com/users/manishkumar8312/following{/other_user}",
+      "gists_url": "https://api.github.com/users/manishkumar8312/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/manishkumar8312/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/manishkumar8312/subscriptions",
+      "organizations_url": "https://api.github.com/users/manishkumar8312/orgs",
+      "repos_url": "https://api.github.com/users/manishkumar8312/repos",
+      "events_url": "https://api.github.com/users/manishkumar8312/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/manishkumar8312/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "751ebcd1504409827490fe726aa2d5fa52e05ed7",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/751ebcd1504409827490fe726aa2d5fa52e05ed7",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/751ebcd1504409827490fe726aa2d5fa52e05ed7"
+      },
+      {
+        "sha": "7d1376c4590bc425b61f4570f5328ce35267987a",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/7d1376c4590bc425b61f4570f5328ce35267987a",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/7d1376c4590bc425b61f4570f5328ce35267987a"
+      }
+    ]
+  },
+  {
+    "sha": "7d1376c4590bc425b61f4570f5328ce35267987a",
+    "node_id": "C_kwDOPC4tQNoAKDdkMTM3NmM0NTkwYmM0MjViNjFmNDU3MGY1MzI4Y2UzNTI2Nzk4N2E",
+    "commit": {
+      "author": {
+        "name": "Rozy koranga",
+        "email": "Rozykoranga@gmail.com",
+        "date": "2025-10-16T17:59:51Z"
+      },
+      "committer": {
+        "name": "Rozy koranga",
+        "email": "Rozykoranga@gmail.com",
+        "date": "2025-10-16T17:59:51Z"
+      },
+      "message": "updated package.json",
+      "tree": {
+        "sha": "187acaacab310d5086d84986c52acf7db55f7bc9",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/trees/187acaacab310d5086d84986c52acf7db55f7bc9"
+      },
+      "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/commits/7d1376c4590bc425b61f4570f5328ce35267987a",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/7d1376c4590bc425b61f4570f5328ce35267987a",
+    "html_url": "https://github.com/manishkumar8312/QuickStay/commit/7d1376c4590bc425b61f4570f5328ce35267987a",
+    "comments_url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/7d1376c4590bc425b61f4570f5328ce35267987a/comments",
+    "author": {
+      "login": "rozy754",
+      "id": 148679172,
+      "node_id": "U_kgDOCNyqBA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/148679172?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rozy754",
+      "html_url": "https://github.com/rozy754",
+      "followers_url": "https://api.github.com/users/rozy754/followers",
+      "following_url": "https://api.github.com/users/rozy754/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rozy754/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rozy754/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rozy754/subscriptions",
+      "organizations_url": "https://api.github.com/users/rozy754/orgs",
+      "repos_url": "https://api.github.com/users/rozy754/repos",
+      "events_url": "https://api.github.com/users/rozy754/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rozy754/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "rozy754",
+      "id": 148679172,
+      "node_id": "U_kgDOCNyqBA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/148679172?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rozy754",
+      "html_url": "https://github.com/rozy754",
+      "followers_url": "https://api.github.com/users/rozy754/followers",
+      "following_url": "https://api.github.com/users/rozy754/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rozy754/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rozy754/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rozy754/subscriptions",
+      "organizations_url": "https://api.github.com/users/rozy754/orgs",
+      "repos_url": "https://api.github.com/users/rozy754/repos",
+      "events_url": "https://api.github.com/users/rozy754/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rozy754/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "517bbd32ac9e85a16f40965fb5c6cd2247ab18aa",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/517bbd32ac9e85a16f40965fb5c6cd2247ab18aa",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/517bbd32ac9e85a16f40965fb5c6cd2247ab18aa"
+      }
+    ]
+  },
+  {
+    "sha": "517bbd32ac9e85a16f40965fb5c6cd2247ab18aa",
+    "node_id": "C_kwDOPC4tQNoAKDUxN2JiZDMyYWM5ZTg1YTE2ZjQwOTY1ZmI1YzZjZDIyNDdhYjE4YWE",
+    "commit": {
+      "author": {
+        "name": "Rozy koranga",
+        "email": "Rozykoranga@gmail.com",
+        "date": "2025-10-16T17:55:21Z"
+      },
+      "committer": {
+        "name": "Rozy koranga",
+        "email": "Rozykoranga@gmail.com",
+        "date": "2025-10-16T17:55:21Z"
+      },
+      "message": "Merge branch 'main' of https://github.com/rozy754/Hotel-Booking",
+      "tree": {
+        "sha": "8308a929afd9a55d611310b42c921475db7de236",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/trees/8308a929afd9a55d611310b42c921475db7de236"
+      },
+      "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/commits/517bbd32ac9e85a16f40965fb5c6cd2247ab18aa",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/517bbd32ac9e85a16f40965fb5c6cd2247ab18aa",
+    "html_url": "https://github.com/manishkumar8312/QuickStay/commit/517bbd32ac9e85a16f40965fb5c6cd2247ab18aa",
+    "comments_url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/517bbd32ac9e85a16f40965fb5c6cd2247ab18aa/comments",
+    "author": {
+      "login": "rozy754",
+      "id": 148679172,
+      "node_id": "U_kgDOCNyqBA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/148679172?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rozy754",
+      "html_url": "https://github.com/rozy754",
+      "followers_url": "https://api.github.com/users/rozy754/followers",
+      "following_url": "https://api.github.com/users/rozy754/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rozy754/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rozy754/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rozy754/subscriptions",
+      "organizations_url": "https://api.github.com/users/rozy754/orgs",
+      "repos_url": "https://api.github.com/users/rozy754/repos",
+      "events_url": "https://api.github.com/users/rozy754/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rozy754/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "rozy754",
+      "id": 148679172,
+      "node_id": "U_kgDOCNyqBA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/148679172?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rozy754",
+      "html_url": "https://github.com/rozy754",
+      "followers_url": "https://api.github.com/users/rozy754/followers",
+      "following_url": "https://api.github.com/users/rozy754/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rozy754/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rozy754/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rozy754/subscriptions",
+      "organizations_url": "https://api.github.com/users/rozy754/orgs",
+      "repos_url": "https://api.github.com/users/rozy754/repos",
+      "events_url": "https://api.github.com/users/rozy754/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rozy754/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "c89018a1b14a17d010cd279550c9c55ba7f45a4d",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/c89018a1b14a17d010cd279550c9c55ba7f45a4d",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/c89018a1b14a17d010cd279550c9c55ba7f45a4d"
+      },
+      {
+        "sha": "751ebcd1504409827490fe726aa2d5fa52e05ed7",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/751ebcd1504409827490fe726aa2d5fa52e05ed7",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/751ebcd1504409827490fe726aa2d5fa52e05ed7"
+      }
+    ]
+  },
+  {
+    "sha": "c89018a1b14a17d010cd279550c9c55ba7f45a4d",
+    "node_id": "C_kwDOPC4tQNoAKGM4OTAxOGExYjE0YTE3ZDAxMGNkMjc5NTUwYzljNTViYTdmNDVhNGQ",
+    "commit": {
+      "author": {
+        "name": "Rozy koranga",
+        "email": "Rozykoranga@gmail.com",
+        "date": "2025-10-16T17:06:25Z"
+      },
+      "committer": {
+        "name": "Rozy koranga",
+        "email": "Rozykoranga@gmail.com",
+        "date": "2025-10-16T17:06:25Z"
+      },
+      "message": "corrected synchronization issue",
+      "tree": {
+        "sha": "996230b2a0227276f9f9c4aadc6431d1e15927f7",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/trees/996230b2a0227276f9f9c4aadc6431d1e15927f7"
+      },
+      "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/commits/c89018a1b14a17d010cd279550c9c55ba7f45a4d",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/c89018a1b14a17d010cd279550c9c55ba7f45a4d",
+    "html_url": "https://github.com/manishkumar8312/QuickStay/commit/c89018a1b14a17d010cd279550c9c55ba7f45a4d",
+    "comments_url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/c89018a1b14a17d010cd279550c9c55ba7f45a4d/comments",
+    "author": {
+      "login": "rozy754",
+      "id": 148679172,
+      "node_id": "U_kgDOCNyqBA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/148679172?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rozy754",
+      "html_url": "https://github.com/rozy754",
+      "followers_url": "https://api.github.com/users/rozy754/followers",
+      "following_url": "https://api.github.com/users/rozy754/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rozy754/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rozy754/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rozy754/subscriptions",
+      "organizations_url": "https://api.github.com/users/rozy754/orgs",
+      "repos_url": "https://api.github.com/users/rozy754/repos",
+      "events_url": "https://api.github.com/users/rozy754/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rozy754/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "rozy754",
+      "id": 148679172,
+      "node_id": "U_kgDOCNyqBA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/148679172?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rozy754",
+      "html_url": "https://github.com/rozy754",
+      "followers_url": "https://api.github.com/users/rozy754/followers",
+      "following_url": "https://api.github.com/users/rozy754/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rozy754/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rozy754/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rozy754/subscriptions",
+      "organizations_url": "https://api.github.com/users/rozy754/orgs",
+      "repos_url": "https://api.github.com/users/rozy754/repos",
+      "events_url": "https://api.github.com/users/rozy754/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rozy754/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "050dedd0471b4500bc4d1d917b88eb7b50361d7f",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/050dedd0471b4500bc4d1d917b88eb7b50361d7f",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/050dedd0471b4500bc4d1d917b88eb7b50361d7f"
+      }
+    ]
+  },
+  {
+    "sha": "751ebcd1504409827490fe726aa2d5fa52e05ed7",
+    "node_id": "C_kwDOPC4tQNoAKDc1MWViY2QxNTA0NDA5ODI3NDkwZmU3MjZhYTJkNWZhNTJlMDVlZDc",
+    "commit": {
+      "author": {
+        "name": "Manish Kumar Sah",
+        "email": "143797883+manishkumar8312@users.noreply.github.com",
+        "date": "2025-10-16T17:02:33Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-10-16T17:02:33Z"
+      },
+      "message": "Merge pull request #14 from Seerxt01/main\n\nAdded Interactive Hotel Map View Feature",
+      "tree": {
+        "sha": "a05a717744d7677e1510064b8270e3b492cb12e8",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/trees/a05a717744d7677e1510064b8270e3b492cb12e8"
+      },
+      "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/commits/751ebcd1504409827490fe726aa2d5fa52e05ed7",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJo8SUpCRC1aQ7uu5UhlAAABesQAHK1v25nLe908KXaoPZKZF+V\n3z1vYgnE/7ErMLxhwAJ5ZV8HY4muJbYI12IGthzmznMQftzcK8APyXzcIJ3ss7nc\nMJFvSlh+Utg8YNcwuBAfl8P7nj+174F7x6lOXcRBjxBDGF952h6iRrgdRp9CAHU6\nSD6CjWFJKAnkeLr1AsqCVP/Do7MecxoGAm96asl1avGM+bYsoToHucQsNJlbPWdE\ntAVmtH1CuqDy1Fe0IZKIl5+cakfuZMR5hYDrGqhzP4UIFIA3s1x6bEuiGafa+GtS\ndRptVXIxyfpdTyjeB15rUI+867mC8435dpiVDaqgMhYKwXzItoW14RY39Dw8PklV\nz4ocEdhjCr0WW1G1OB+JZFeT9//Dz+mKt0IvTvbR7ZAxHjymopf2c6rlscgJj57d\nnW/inVouMEfoHuvccW7g+GTQ4r5ZT1b/OPJNtMBFTogLC8HlDi0H5T05TZiVGBrq\nlZnx8runjXFn9lSAtLdKQqF69NtNK+YjRhGrqGHB32ADncFaWSgxXp1NBQCc2zhb\nt/tWKrCLhjI5FHBi1/omdBbD0yuXwCwpIJIXSX6HPaRU9pHcxGWUM4Khbj9whdhZ\nLn6npeP+p/+YuIO6WXKh7pkIzUQd8MxEtBcKIv71Bhqf49J0q9PNnMocJJNkc8Ou\ntqAtHRQGud6TCBOgYKXo\n=By7n\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree a05a717744d7677e1510064b8270e3b492cb12e8\nparent 658181def31734d425e28691a80f757e668f8b22\nparent 4968a0f833d97940cb53ade7b968468c36e0db96\nauthor Manish Kumar Sah <143797883+manishkumar8312@users.noreply.github.com> 1760634153 +0530\ncommitter GitHub <noreply@github.com> 1760634153 +0530\n\nMerge pull request #14 from Seerxt01/main\n\nAdded Interactive Hotel Map View Feature",
+        "verified_at": "2025-10-16T17:02:33Z"
+      }
+    },
+    "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/751ebcd1504409827490fe726aa2d5fa52e05ed7",
+    "html_url": "https://github.com/manishkumar8312/QuickStay/commit/751ebcd1504409827490fe726aa2d5fa52e05ed7",
+    "comments_url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/751ebcd1504409827490fe726aa2d5fa52e05ed7/comments",
+    "author": {
+      "login": "manishkumar8312",
+      "id": 143797883,
+      "node_id": "U_kgDOCJIuew",
+      "avatar_url": "https://avatars.githubusercontent.com/u/143797883?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/manishkumar8312",
+      "html_url": "https://github.com/manishkumar8312",
+      "followers_url": "https://api.github.com/users/manishkumar8312/followers",
+      "following_url": "https://api.github.com/users/manishkumar8312/following{/other_user}",
+      "gists_url": "https://api.github.com/users/manishkumar8312/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/manishkumar8312/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/manishkumar8312/subscriptions",
+      "organizations_url": "https://api.github.com/users/manishkumar8312/orgs",
+      "repos_url": "https://api.github.com/users/manishkumar8312/repos",
+      "events_url": "https://api.github.com/users/manishkumar8312/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/manishkumar8312/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "658181def31734d425e28691a80f757e668f8b22",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/658181def31734d425e28691a80f757e668f8b22",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/658181def31734d425e28691a80f757e668f8b22"
+      },
+      {
+        "sha": "4968a0f833d97940cb53ade7b968468c36e0db96",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/4968a0f833d97940cb53ade7b968468c36e0db96",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/4968a0f833d97940cb53ade7b968468c36e0db96"
+      }
+    ]
+  },
+  {
+    "sha": "658181def31734d425e28691a80f757e668f8b22",
+    "node_id": "C_kwDOPC4tQNoAKDY1ODE4MWRlZjMxNzM0ZDQyNWUyODY5MWE4MGY3NTdlNjY4ZjhiMjI",
+    "commit": {
+      "author": {
+        "name": "Manish Kumar Sah",
+        "email": "143797883+manishkumar8312@users.noreply.github.com",
+        "date": "2025-10-16T17:01:44Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-10-16T17:01:44Z"
+      },
+      "message": "Merge pull request #38 from rozy754/main\n\n\u201cImplement Dark Mode Theme Using React Context + Tailwind\u201d",
+      "tree": {
+        "sha": "2df4d1ca1b536bea7c199d159a016efcb8f94241",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/trees/2df4d1ca1b536bea7c199d159a016efcb8f94241"
+      },
+      "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/commits/658181def31734d425e28691a80f757e668f8b22",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJo8ST4CRC1aQ7uu5UhlAAAa0wQADlI4jNqoereJ32mi9wY5pbz\nnChpZIxInVx6wxESLksPH8k5Cxj0njSJsSYxEqW1szJ/0vlp/ifmKogrFR8yXn6z\nGefCyslEgsiWSURf+UOuxS1hzmlqBmlHH1Y2f9FIIceY8eu92Km4YtZ65STOUJ7k\nwotew2gxZ00GOFPTVyDfkLKnkCLoYyJCTMyzeuo+dMHUmaCq9WD+/WBI11jbQnJJ\nvKQP2+1RMDwcfekQNIju8GeSr9GhE+e4SL7x2CrK9Vdz6FUuai9hvYfX16ebh5Wl\nLlq+BerGn0slbA+KWj6zPabri9M/qwonY2rACkoWezyDrSkl4VdW8agFsBoNf5UE\n1fspG6V3B3xstj2C+Yh2GWX6eXFs4lQZ2DiGgqxVAyWDpQ3J2kjm6F3IgG+vqISG\nAr3ZmkVucIjELbkDIO7zuJ91HfEhMLkvuDnNpDzlwMX2vDU1YWQqg0Ud7LuQnnrF\nsdkVCsJw6ZEkqKoUncNIzfMlm0+Fyfxnhbk1aatuhPrO/s0NB2fvT+itLjND536l\nnrKw2qbQMw5s7tUIUutPhk32186yhJ2b7D7F/SJXstR08+CvgZoe/76raan0JAlY\nz7stGI+0rc6ijXUp6TiA+BfV8x5iELF7XFQ7o80QSqHwq2F5ptUpRCtqk5V9lYnp\nVP1oVM4rxMFq6no3ZrvK\n=u5Oh\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 2df4d1ca1b536bea7c199d159a016efcb8f94241\nparent 6c68dadb0ea893051551ca36236531b4958f75c7\nparent 050dedd0471b4500bc4d1d917b88eb7b50361d7f\nauthor Manish Kumar Sah <143797883+manishkumar8312@users.noreply.github.com> 1760634104 +0530\ncommitter GitHub <noreply@github.com> 1760634104 +0530\n\nMerge pull request #38 from rozy754/main\n\n\u201cImplement Dark Mode Theme Using React Context + Tailwind\u201d",
+        "verified_at": "2025-10-16T17:01:44Z"
+      }
+    },
+    "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/658181def31734d425e28691a80f757e668f8b22",
+    "html_url": "https://github.com/manishkumar8312/QuickStay/commit/658181def31734d425e28691a80f757e668f8b22",
+    "comments_url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/658181def31734d425e28691a80f757e668f8b22/comments",
+    "author": {
+      "login": "manishkumar8312",
+      "id": 143797883,
+      "node_id": "U_kgDOCJIuew",
+      "avatar_url": "https://avatars.githubusercontent.com/u/143797883?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/manishkumar8312",
+      "html_url": "https://github.com/manishkumar8312",
+      "followers_url": "https://api.github.com/users/manishkumar8312/followers",
+      "following_url": "https://api.github.com/users/manishkumar8312/following{/other_user}",
+      "gists_url": "https://api.github.com/users/manishkumar8312/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/manishkumar8312/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/manishkumar8312/subscriptions",
+      "organizations_url": "https://api.github.com/users/manishkumar8312/orgs",
+      "repos_url": "https://api.github.com/users/manishkumar8312/repos",
+      "events_url": "https://api.github.com/users/manishkumar8312/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/manishkumar8312/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "6c68dadb0ea893051551ca36236531b4958f75c7",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/6c68dadb0ea893051551ca36236531b4958f75c7",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/6c68dadb0ea893051551ca36236531b4958f75c7"
+      },
+      {
+        "sha": "050dedd0471b4500bc4d1d917b88eb7b50361d7f",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/050dedd0471b4500bc4d1d917b88eb7b50361d7f",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/050dedd0471b4500bc4d1d917b88eb7b50361d7f"
+      }
+    ]
+  },
+  {
+    "sha": "050dedd0471b4500bc4d1d917b88eb7b50361d7f",
+    "node_id": "C_kwDOPC4tQNoAKDA1MGRlZGQwNDcxYjQ1MDBiYzRkMWQ5MTdiODhlYjdiNTAzNjFkN2Y",
+    "commit": {
+      "author": {
+        "name": "Rozy koranga",
+        "email": "Rozykoranga@gmail.com",
+        "date": "2025-10-16T16:28:24Z"
+      },
+      "committer": {
+        "name": "Rozy koranga",
+        "email": "Rozykoranga@gmail.com",
+        "date": "2025-10-16T16:28:24Z"
+      },
+      "message": "corrected index.css",
+      "tree": {
+        "sha": "2df4d1ca1b536bea7c199d159a016efcb8f94241",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/trees/2df4d1ca1b536bea7c199d159a016efcb8f94241"
+      },
+      "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/commits/050dedd0471b4500bc4d1d917b88eb7b50361d7f",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/050dedd0471b4500bc4d1d917b88eb7b50361d7f",
+    "html_url": "https://github.com/manishkumar8312/QuickStay/commit/050dedd0471b4500bc4d1d917b88eb7b50361d7f",
+    "comments_url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/050dedd0471b4500bc4d1d917b88eb7b50361d7f/comments",
+    "author": {
+      "login": "rozy754",
+      "id": 148679172,
+      "node_id": "U_kgDOCNyqBA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/148679172?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rozy754",
+      "html_url": "https://github.com/rozy754",
+      "followers_url": "https://api.github.com/users/rozy754/followers",
+      "following_url": "https://api.github.com/users/rozy754/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rozy754/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rozy754/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rozy754/subscriptions",
+      "organizations_url": "https://api.github.com/users/rozy754/orgs",
+      "repos_url": "https://api.github.com/users/rozy754/repos",
+      "events_url": "https://api.github.com/users/rozy754/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rozy754/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "rozy754",
+      "id": 148679172,
+      "node_id": "U_kgDOCNyqBA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/148679172?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rozy754",
+      "html_url": "https://github.com/rozy754",
+      "followers_url": "https://api.github.com/users/rozy754/followers",
+      "following_url": "https://api.github.com/users/rozy754/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rozy754/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rozy754/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rozy754/subscriptions",
+      "organizations_url": "https://api.github.com/users/rozy754/orgs",
+      "repos_url": "https://api.github.com/users/rozy754/repos",
+      "events_url": "https://api.github.com/users/rozy754/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rozy754/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "22bd0653b61c353e88b9087908a50211248b50ba",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/22bd0653b61c353e88b9087908a50211248b50ba",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/22bd0653b61c353e88b9087908a50211248b50ba"
+      }
+    ]
+  },
+  {
+    "sha": "22bd0653b61c353e88b9087908a50211248b50ba",
+    "node_id": "C_kwDOPC4tQNoAKDIyYmQwNjUzYjYxYzM1M2U4OGI5MDg3OTA4YTUwMjExMjQ4YjUwYmE",
+    "commit": {
+      "author": {
+        "name": "Rozy koranga",
+        "email": "Rozykoranga@gmail.com",
+        "date": "2025-10-16T16:23:55Z"
+      },
+      "committer": {
+        "name": "Rozy koranga",
+        "email": "Rozykoranga@gmail.com",
+        "date": "2025-10-16T16:23:55Z"
+      },
+      "message": "correct herosection for theme toggle",
+      "tree": {
+        "sha": "fb5b92f24972de448671f5a8d9b32efcd32271ff",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/trees/fb5b92f24972de448671f5a8d9b32efcd32271ff"
+      },
+      "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/commits/22bd0653b61c353e88b9087908a50211248b50ba",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/22bd0653b61c353e88b9087908a50211248b50ba",
+    "html_url": "https://github.com/manishkumar8312/QuickStay/commit/22bd0653b61c353e88b9087908a50211248b50ba",
+    "comments_url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/22bd0653b61c353e88b9087908a50211248b50ba/comments",
+    "author": {
+      "login": "rozy754",
+      "id": 148679172,
+      "node_id": "U_kgDOCNyqBA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/148679172?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rozy754",
+      "html_url": "https://github.com/rozy754",
+      "followers_url": "https://api.github.com/users/rozy754/followers",
+      "following_url": "https://api.github.com/users/rozy754/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rozy754/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rozy754/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rozy754/subscriptions",
+      "organizations_url": "https://api.github.com/users/rozy754/orgs",
+      "repos_url": "https://api.github.com/users/rozy754/repos",
+      "events_url": "https://api.github.com/users/rozy754/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rozy754/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "rozy754",
+      "id": 148679172,
+      "node_id": "U_kgDOCNyqBA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/148679172?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rozy754",
+      "html_url": "https://github.com/rozy754",
+      "followers_url": "https://api.github.com/users/rozy754/followers",
+      "following_url": "https://api.github.com/users/rozy754/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rozy754/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rozy754/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rozy754/subscriptions",
+      "organizations_url": "https://api.github.com/users/rozy754/orgs",
+      "repos_url": "https://api.github.com/users/rozy754/repos",
+      "events_url": "https://api.github.com/users/rozy754/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rozy754/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "40608a05eccaed8db10ba8a642b475098ae4f71f",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/40608a05eccaed8db10ba8a642b475098ae4f71f",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/40608a05eccaed8db10ba8a642b475098ae4f71f"
+      }
+    ]
+  },
+  {
+    "sha": "40608a05eccaed8db10ba8a642b475098ae4f71f",
+    "node_id": "C_kwDOPC4tQNoAKDQwNjA4YTA1ZWNjYWVkOGRiMTBiYThhNjQyYjQ3NTA5OGFlNGY3MWY",
+    "commit": {
+      "author": {
+        "name": "Rozy koranga",
+        "email": "Rozykoranga@gmail.com",
+        "date": "2025-10-15T19:52:39Z"
+      },
+      "committer": {
+        "name": "Rozy koranga",
+        "email": "Rozykoranga@gmail.com",
+        "date": "2025-10-15T19:52:39Z"
+      },
+      "message": "added dark theme",
+      "tree": {
+        "sha": "ee0caf0c22fb4c54f1d5a194a2e8432a349b8fec",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/trees/ee0caf0c22fb4c54f1d5a194a2e8432a349b8fec"
+      },
+      "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/commits/40608a05eccaed8db10ba8a642b475098ae4f71f",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/40608a05eccaed8db10ba8a642b475098ae4f71f",
+    "html_url": "https://github.com/manishkumar8312/QuickStay/commit/40608a05eccaed8db10ba8a642b475098ae4f71f",
+    "comments_url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/40608a05eccaed8db10ba8a642b475098ae4f71f/comments",
+    "author": {
+      "login": "rozy754",
+      "id": 148679172,
+      "node_id": "U_kgDOCNyqBA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/148679172?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rozy754",
+      "html_url": "https://github.com/rozy754",
+      "followers_url": "https://api.github.com/users/rozy754/followers",
+      "following_url": "https://api.github.com/users/rozy754/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rozy754/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rozy754/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rozy754/subscriptions",
+      "organizations_url": "https://api.github.com/users/rozy754/orgs",
+      "repos_url": "https://api.github.com/users/rozy754/repos",
+      "events_url": "https://api.github.com/users/rozy754/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rozy754/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "rozy754",
+      "id": 148679172,
+      "node_id": "U_kgDOCNyqBA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/148679172?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rozy754",
+      "html_url": "https://github.com/rozy754",
+      "followers_url": "https://api.github.com/users/rozy754/followers",
+      "following_url": "https://api.github.com/users/rozy754/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rozy754/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rozy754/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rozy754/subscriptions",
+      "organizations_url": "https://api.github.com/users/rozy754/orgs",
+      "repos_url": "https://api.github.com/users/rozy754/repos",
+      "events_url": "https://api.github.com/users/rozy754/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rozy754/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "6c68dadb0ea893051551ca36236531b4958f75c7",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/6c68dadb0ea893051551ca36236531b4958f75c7",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/6c68dadb0ea893051551ca36236531b4958f75c7"
+      }
+    ]
+  },
+  {
+    "sha": "6c68dadb0ea893051551ca36236531b4958f75c7",
+    "node_id": "C_kwDOPC4tQNoAKDZjNjhkYWRiMGVhODkzMDUxNTUxY2EzNjIzNjUzMWI0OTU4Zjc1Yzc",
+    "commit": {
+      "author": {
+        "name": "Manish Kumar Sah",
+        "email": "143797883+manishkumar8312@users.noreply.github.com",
+        "date": "2025-10-14T17:25:50Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-10-14T17:25:50Z"
+      },
+      "message": "Update README.md",
+      "tree": {
+        "sha": "088e90bf045e0a9a21c270d139a9ce85306fcff1",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/trees/088e90bf045e0a9a21c270d139a9ce85306fcff1"
+      },
+      "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/commits/6c68dadb0ea893051551ca36236531b4958f75c7",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJo7oeeCRC1aQ7uu5UhlAAAhWAQABnqHqGaV8hBYlL6uT2FUaZv\np+jgQcdKbXVb4nW6UjdFks98v9/YNFnGMAp2wPG5PTVKiKZ2hbTKWRs6HEpt+X7B\nZBfV7Dl99NhPgq9FfG2+E8ureHkNB7Aoeg0yJEs64hGl4JXidmZcQllwu+DVWE20\nsIlW3ulyyWewAgOO6SDJs/aRhqZblL90rT0HwkG+0SuAihIpvMFLsPY17Jhe00fp\nnHBj/S9E6e7Eq11I9FrROSlNnDFUoxIx9E+X1TJeCzbASE+51l+YvjkR9anZ+Jwz\nrPjuX1vkhC0VJ/r63qGWW2PiGi/0W5ybcAO17Qxje0oJ9Nb2eNVLfvTr3YmAzLux\nClmI1QX6H0HdQL6LCsO9Lw9/H7JsCFR26BjMoPOY/T33bZ7iyabTN84CFW82Wucu\ngfYIca8wKTMlq9zu8nNIzHlU8I1ZDYoU/a+9kCFkxx/RdGE34JPGZmhUuuB0MkME\nMdgqF0GuP9IqBXiBhlEk4TwXJXYF3t/l5KVBhBZIwFdZpGLnFlw+rWnv0ZgLGqGd\nFsqeNzSgXJfz00nTTjvIZLH5tAht1FCe70YOZup35d0Dfa1s0ASdPlVL53znK3qH\n9Z/fYhvoRSCs+jl/SDi3fMMT77pKl9sXO7TKojIfSfATmHQ91W8/9kwuXoXudyB+\n5kXJyoznlhnJQNn7tn4t\n=rpaG\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 088e90bf045e0a9a21c270d139a9ce85306fcff1\nparent 7424bce62dac20ef2d8812732cb2bb3d325017f5\nauthor Manish Kumar Sah <143797883+manishkumar8312@users.noreply.github.com> 1760462750 +0530\ncommitter GitHub <noreply@github.com> 1760462750 +0530\n\nUpdate README.md",
+        "verified_at": "2025-10-14T17:25:51Z"
+      }
+    },
+    "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/6c68dadb0ea893051551ca36236531b4958f75c7",
+    "html_url": "https://github.com/manishkumar8312/QuickStay/commit/6c68dadb0ea893051551ca36236531b4958f75c7",
+    "comments_url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/6c68dadb0ea893051551ca36236531b4958f75c7/comments",
+    "author": {
+      "login": "manishkumar8312",
+      "id": 143797883,
+      "node_id": "U_kgDOCJIuew",
+      "avatar_url": "https://avatars.githubusercontent.com/u/143797883?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/manishkumar8312",
+      "html_url": "https://github.com/manishkumar8312",
+      "followers_url": "https://api.github.com/users/manishkumar8312/followers",
+      "following_url": "https://api.github.com/users/manishkumar8312/following{/other_user}",
+      "gists_url": "https://api.github.com/users/manishkumar8312/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/manishkumar8312/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/manishkumar8312/subscriptions",
+      "organizations_url": "https://api.github.com/users/manishkumar8312/orgs",
+      "repos_url": "https://api.github.com/users/manishkumar8312/repos",
+      "events_url": "https://api.github.com/users/manishkumar8312/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/manishkumar8312/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "7424bce62dac20ef2d8812732cb2bb3d325017f5",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/7424bce62dac20ef2d8812732cb2bb3d325017f5",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/7424bce62dac20ef2d8812732cb2bb3d325017f5"
+      }
+    ]
+  },
+  {
+    "sha": "7424bce62dac20ef2d8812732cb2bb3d325017f5",
+    "node_id": "C_kwDOPC4tQNoAKDc0MjRiY2U2MmRhYzIwZWYyZDg4MTI3MzJjYjJiYjNkMzI1MDE3ZjU",
+    "commit": {
+      "author": {
+        "name": "Manish Kumar Sah",
+        "email": "143797883+manishkumar8312@users.noreply.github.com",
+        "date": "2025-09-29T17:24:36Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-09-29T17:24:36Z"
+      },
+      "message": "Merge pull request #36 from rozy754/main\n\nAdded Quick Help Chatbot using Botpress",
+      "tree": {
+        "sha": "60ffafe91080bcfe915a69538bbd615013d0afae",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/trees/60ffafe91080bcfe915a69538bbd615013d0afae"
+      },
+      "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/commits/7424bce62dac20ef2d8812732cb2bb3d325017f5",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJo2sDUCRC1aQ7uu5UhlAAAgbkQAI653hGO+Te8L2sMajUrb8ZL\nA8sfTZOmoz4RIhRzaahH0BR1HZvQj1kWD4DsQcgrUvT4rpS+aEzDDYGRL8VtuEAa\nQeaRUJMSfj0tD7ZdpRjXIpVaoAMlyxiU8rG1ULHTWXvlwrQbq1mO9VnKRYWy2rWw\nwpTdJPlSULk83WYNkpf5CDTF1H4YrdmsOJMRypW6BT10tQb5JepJ7WeaxouZExdP\nkF6rbOh1fmsliMg0TPPZNWj9lF7bPIePK9+oufGGjvB6V+H8BjPj/q5IWuZ7avtD\neoSNs+xcoFbXD5CbsDjsSzBGuFtv9A7Fol1Bo1IqKl0ZSr4XVGyE/XJAZCSUcHPI\nC/2LkNF3+aUwRt3R6FaeZb5xdpZ8uqYLr0qIep6Z2SYod2Rue7cADVCuj5F8prhQ\n8kStyxZKAkBz3TOotE5t98mcZGDV0M1MvQJ5FEK8C4cQiBU+V9HM+g53nUeUsFyi\nwWlHUg9r4GTnj296V271S6nPiapbzs/lXIZ6N+KwYwhw0l2kdfPb0U40NFFLTPbL\nKmNpKSTYoJTThScR9BUAiFiuc5ZkVSwBDjbiXsn/n3yL10PS2OzdTdhfThg/47Ba\nVhsH5DF8xuobgf2pdQJlueIJZSuuvddTsO0nCrrtzwz1QJ3nywwGmyCjTtgoM7ww\nJzfhuYP3GA+kQJCtFAvc\n=WUhi\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 60ffafe91080bcfe915a69538bbd615013d0afae\nparent f8d08615080940401f361e66fa53f94b0b632718\nparent e34c60acc08e29c156db8f06ea9898410b0c0360\nauthor Manish Kumar Sah <143797883+manishkumar8312@users.noreply.github.com> 1759166676 +0530\ncommitter GitHub <noreply@github.com> 1759166676 +0530\n\nMerge pull request #36 from rozy754/main\n\nAdded Quick Help Chatbot using Botpress",
+        "verified_at": "2025-09-29T17:24:37Z"
+      }
+    },
+    "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/7424bce62dac20ef2d8812732cb2bb3d325017f5",
+    "html_url": "https://github.com/manishkumar8312/QuickStay/commit/7424bce62dac20ef2d8812732cb2bb3d325017f5",
+    "comments_url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/7424bce62dac20ef2d8812732cb2bb3d325017f5/comments",
+    "author": {
+      "login": "manishkumar8312",
+      "id": 143797883,
+      "node_id": "U_kgDOCJIuew",
+      "avatar_url": "https://avatars.githubusercontent.com/u/143797883?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/manishkumar8312",
+      "html_url": "https://github.com/manishkumar8312",
+      "followers_url": "https://api.github.com/users/manishkumar8312/followers",
+      "following_url": "https://api.github.com/users/manishkumar8312/following{/other_user}",
+      "gists_url": "https://api.github.com/users/manishkumar8312/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/manishkumar8312/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/manishkumar8312/subscriptions",
+      "organizations_url": "https://api.github.com/users/manishkumar8312/orgs",
+      "repos_url": "https://api.github.com/users/manishkumar8312/repos",
+      "events_url": "https://api.github.com/users/manishkumar8312/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/manishkumar8312/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "f8d08615080940401f361e66fa53f94b0b632718",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/f8d08615080940401f361e66fa53f94b0b632718",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/f8d08615080940401f361e66fa53f94b0b632718"
+      },
+      {
+        "sha": "e34c60acc08e29c156db8f06ea9898410b0c0360",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/e34c60acc08e29c156db8f06ea9898410b0c0360",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/e34c60acc08e29c156db8f06ea9898410b0c0360"
+      }
+    ]
+  },
+  {
+    "sha": "e34c60acc08e29c156db8f06ea9898410b0c0360",
+    "node_id": "C_kwDOPC4tQNoAKGUzNGM2MGFjYzA4ZTI5YzE1NmRiOGYwNmVhOTg5ODQxMGIwYzAzNjA",
+    "commit": {
+      "author": {
+        "name": "Rozy koranga",
+        "email": "Rozykoranga@gmail.com",
+        "date": "2025-09-29T14:11:14Z"
+      },
+      "committer": {
+        "name": "Rozy koranga",
+        "email": "Rozykoranga@gmail.com",
+        "date": "2025-09-29T14:11:14Z"
+      },
+      "message": "chatbot added",
+      "tree": {
+        "sha": "60ffafe91080bcfe915a69538bbd615013d0afae",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/trees/60ffafe91080bcfe915a69538bbd615013d0afae"
+      },
+      "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/commits/e34c60acc08e29c156db8f06ea9898410b0c0360",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/e34c60acc08e29c156db8f06ea9898410b0c0360",
+    "html_url": "https://github.com/manishkumar8312/QuickStay/commit/e34c60acc08e29c156db8f06ea9898410b0c0360",
+    "comments_url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/e34c60acc08e29c156db8f06ea9898410b0c0360/comments",
+    "author": {
+      "login": "rozy754",
+      "id": 148679172,
+      "node_id": "U_kgDOCNyqBA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/148679172?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rozy754",
+      "html_url": "https://github.com/rozy754",
+      "followers_url": "https://api.github.com/users/rozy754/followers",
+      "following_url": "https://api.github.com/users/rozy754/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rozy754/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rozy754/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rozy754/subscriptions",
+      "organizations_url": "https://api.github.com/users/rozy754/orgs",
+      "repos_url": "https://api.github.com/users/rozy754/repos",
+      "events_url": "https://api.github.com/users/rozy754/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rozy754/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "rozy754",
+      "id": 148679172,
+      "node_id": "U_kgDOCNyqBA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/148679172?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rozy754",
+      "html_url": "https://github.com/rozy754",
+      "followers_url": "https://api.github.com/users/rozy754/followers",
+      "following_url": "https://api.github.com/users/rozy754/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rozy754/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rozy754/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rozy754/subscriptions",
+      "organizations_url": "https://api.github.com/users/rozy754/orgs",
+      "repos_url": "https://api.github.com/users/rozy754/repos",
+      "events_url": "https://api.github.com/users/rozy754/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rozy754/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "f8d08615080940401f361e66fa53f94b0b632718",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/f8d08615080940401f361e66fa53f94b0b632718",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/f8d08615080940401f361e66fa53f94b0b632718"
+      }
+    ]
+  },
+  {
+    "sha": "f8d08615080940401f361e66fa53f94b0b632718",
+    "node_id": "C_kwDOPC4tQNoAKGY4ZDA4NjE1MDgwOTQwNDAxZjM2MWU2NmZhNTNmOTRiMGI2MzI3MTg",
+    "commit": {
+      "author": {
+        "name": "Manish Kumar Sah",
+        "email": "143797883+manishkumar8312@users.noreply.github.com",
+        "date": "2025-08-30T15:28:44Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-08-30T15:28:44Z"
+      },
+      "message": "Update README.md",
+      "tree": {
+        "sha": "512d7231697d0bed5e50b19e964e6e0f44842665",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/trees/512d7231697d0bed5e50b19e964e6e0f44842665"
+      },
+      "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/commits/f8d08615080940401f361e66fa53f94b0b632718",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJosxisCRC1aQ7uu5UhlAAAvUoQAAZnYw+TzRZhD1OIa55M5OiA\nepfwKJuXjFlPlpongKW1D5W+RO8M0lsv+xY4yIGzI7qpZe8ahmKwWp+d/XFhc3sg\nJdd0t1D4mZoRNZ1GX2rkKIgiWQY4f5XAxIpSe8M1kkQRt8u//uIWuQNeZ3tJEf4b\niH2LFRqNDXIYtKfHyde0LwwyyQQIU2J7xvfd+dxey87UQW+mQQ1o9QRG6hx/L3NA\nDZmi5Dc1CbeJqGbk1UNuhidps3piMjiU22wu03p7c6fjPCLpml3cADCpwpD5UnOI\np1ga7IfMHHSbSnZ6s2T1tjwlLW207D0BPik0VPG1C2WXETnFZCvGc4EOnpFfjUbE\n5lc7FkoXDpRxSkzWKPwp97XEqiMpQYk8DbyAmhqVH5skK+YeMU7ooLU4rMG8toPg\nB/+oXJLuHjSJaJPGmct3rjnZAL8ld+3Rcwc0LWRKDbgVONzTlH5v3XDFH3u3lNkD\n9n3fA4D8YK0pJ1ZO6kcNagdYjnSJSMDFM8pcNBhzWQafX+w2oBoWJBsI3vJjsJlx\nw/HRcl4wvepjaDeZ+1w6uGmnbXWkF9GxxmwfR5RrkH3vVTZB3+rGmAYWTQKwlVXu\neDBC0AHO8IW3VFq9GJv5FeoUmGcmzeiC7dnsYoDvd/c6TuJXwrCygKFgoBRCol7U\n/odTkRf21+6bSb5BV9Pm\n=cZ3H\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 512d7231697d0bed5e50b19e964e6e0f44842665\nparent 1c0e5187eb7dcf45803b20ebbc1b1928ea521992\nauthor Manish Kumar Sah <143797883+manishkumar8312@users.noreply.github.com> 1756567724 +0530\ncommitter GitHub <noreply@github.com> 1756567724 +0530\n\nUpdate README.md",
+        "verified_at": "2025-08-30T15:28:45Z"
+      }
+    },
+    "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/f8d08615080940401f361e66fa53f94b0b632718",
+    "html_url": "https://github.com/manishkumar8312/QuickStay/commit/f8d08615080940401f361e66fa53f94b0b632718",
+    "comments_url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/f8d08615080940401f361e66fa53f94b0b632718/comments",
+    "author": {
+      "login": "manishkumar8312",
+      "id": 143797883,
+      "node_id": "U_kgDOCJIuew",
+      "avatar_url": "https://avatars.githubusercontent.com/u/143797883?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/manishkumar8312",
+      "html_url": "https://github.com/manishkumar8312",
+      "followers_url": "https://api.github.com/users/manishkumar8312/followers",
+      "following_url": "https://api.github.com/users/manishkumar8312/following{/other_user}",
+      "gists_url": "https://api.github.com/users/manishkumar8312/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/manishkumar8312/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/manishkumar8312/subscriptions",
+      "organizations_url": "https://api.github.com/users/manishkumar8312/orgs",
+      "repos_url": "https://api.github.com/users/manishkumar8312/repos",
+      "events_url": "https://api.github.com/users/manishkumar8312/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/manishkumar8312/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "1c0e5187eb7dcf45803b20ebbc1b1928ea521992",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/1c0e5187eb7dcf45803b20ebbc1b1928ea521992",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/1c0e5187eb7dcf45803b20ebbc1b1928ea521992"
+      }
+    ]
+  },
+  {
+    "sha": "1c0e5187eb7dcf45803b20ebbc1b1928ea521992",
+    "node_id": "C_kwDOPC4tQNoAKDFjMGU1MTg3ZWI3ZGNmNDU4MDNiMjBlYmJjMWIxOTI4ZWE1MjE5OTI",
+    "commit": {
+      "author": {
+        "name": "Manish Kumar Sah",
+        "email": "143797883+manishkumar8312@users.noreply.github.com",
+        "date": "2025-08-28T15:33:15Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-08-28T15:33:15Z"
+      },
+      "message": "Update README.md",
+      "tree": {
+        "sha": "512d7231697d0bed5e50b19e964e6e0f44842665",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/trees/512d7231697d0bed5e50b19e964e6e0f44842665"
+      },
+      "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/commits/1c0e5187eb7dcf45803b20ebbc1b1928ea521992",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJosHa7CRC1aQ7uu5UhlAAARZ8QAH4+4pifaJXm6XGuOkORxpJt\n+BeSbeY5tQlfTsFM9GZiFiltiGvsmE+NAejXlebnADYLy+x/SBF6C/WPzgk92Vts\nPVS8tSaY077xw/d30JYbxajpuJaWW/mIKQwNb/ot4T8tM8EIX2wcgU0JoAcZJuFA\naMghdFmoDrUrgGD8OnDb949X22Ar6VrW6O0ppSrOuK+Beht6deGQG2RGBE1XZ95h\ngE5OIWpX+N98epKkuC58pRz96SNvmSz6BDYWBytbZEDc1K4WoeEL/v9zjhw0w+vh\n8Iu0CCxr5f9DTM2yFHiGWv5Pyu6gABHFgW5X3+gRRjh/Y+e1mN/sq/JMC83eEWjH\npPkQ9LK9R4jWUBaR+9jXyQHyEwPZUz26hZ18a4PCc14rzvoADjfGZdnTZ7JuyBL2\n0f4asrRZwN3LqrTZyZNsWcuDoB5muvMGX+YG2BVCzx15Im+ocBy89Ps7SQm96YEo\nufbvXIeOVMKF4QwWPAmc9PcTGKheIg5bRl9YtrDi+MUp6iZkD3+Y8VlQ0oeYsiHJ\nbCDGlPl8KU6UrICisjn2xqu1lPyRenI1azCsuZ5n20d90krmUAzGzxYsz7cfF8KC\nfAZwv2SPD7ZNqeyb7tM0ZPmr8apU4p8NR4gIUhhV5wmND+xK6vtMbLCZ2Lfli6QZ\nKtQqaNiTuoyfKd8x2uQ5\n=Q/sA\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 512d7231697d0bed5e50b19e964e6e0f44842665\nparent f0d757ef5f8c9e9e7c812e75ea3dd9bb7b283695\nauthor Manish Kumar Sah <143797883+manishkumar8312@users.noreply.github.com> 1756395195 +0530\ncommitter GitHub <noreply@github.com> 1756395195 +0530\n\nUpdate README.md",
+        "verified_at": "2025-08-28T15:33:16Z"
+      }
+    },
+    "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/1c0e5187eb7dcf45803b20ebbc1b1928ea521992",
+    "html_url": "https://github.com/manishkumar8312/QuickStay/commit/1c0e5187eb7dcf45803b20ebbc1b1928ea521992",
+    "comments_url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/1c0e5187eb7dcf45803b20ebbc1b1928ea521992/comments",
+    "author": {
+      "login": "manishkumar8312",
+      "id": 143797883,
+      "node_id": "U_kgDOCJIuew",
+      "avatar_url": "https://avatars.githubusercontent.com/u/143797883?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/manishkumar8312",
+      "html_url": "https://github.com/manishkumar8312",
+      "followers_url": "https://api.github.com/users/manishkumar8312/followers",
+      "following_url": "https://api.github.com/users/manishkumar8312/following{/other_user}",
+      "gists_url": "https://api.github.com/users/manishkumar8312/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/manishkumar8312/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/manishkumar8312/subscriptions",
+      "organizations_url": "https://api.github.com/users/manishkumar8312/orgs",
+      "repos_url": "https://api.github.com/users/manishkumar8312/repos",
+      "events_url": "https://api.github.com/users/manishkumar8312/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/manishkumar8312/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "f0d757ef5f8c9e9e7c812e75ea3dd9bb7b283695",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/f0d757ef5f8c9e9e7c812e75ea3dd9bb7b283695",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/f0d757ef5f8c9e9e7c812e75ea3dd9bb7b283695"
+      }
+    ]
+  },
+  {
+    "sha": "f0d757ef5f8c9e9e7c812e75ea3dd9bb7b283695",
+    "node_id": "C_kwDOPC4tQNoAKGYwZDc1N2VmNWY4YzllOWU3YzgxMmU3NWVhM2RkOWJiN2IyODM2OTU",
+    "commit": {
+      "author": {
+        "name": "Manish Kumar Sah",
+        "email": "143797883+manishkumar8312@users.noreply.github.com",
+        "date": "2025-08-21T18:17:42Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-08-21T18:17:42Z"
+      },
+      "message": "Update README.md",
+      "tree": {
+        "sha": "292163f2066930782288932c7301ba59c8d73fe9",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/trees/292163f2066930782288932c7301ba59c8d73fe9"
+      },
+      "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/commits/f0d757ef5f8c9e9e7c812e75ea3dd9bb7b283695",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJop2LGCRC1aQ7uu5UhlAAACewQAGvn01d7YU/cOq0qYEHdo6gi\nwRJmzZsIta6hz9gWYEb8KUWF1LG2bOGR0fCnAOpu7zlQaS7ebLtHnVX0BeoC2+LX\n+6nBPdwhrqw5ILsIsUoszaKR8QIaQKjnC/QsFIjMPpP4FP/dU3t1kzkCENRo8MiB\nwNUmyCtRMCeECiMc0iwhbP5kxWJK6AINSCjVa1fN5R9vxQ6sa4G0d7I5h6owD7SQ\nP1lLMWkNes/n90b33DMt8VaWBIQ0B6Mf+TWNhJRbAQrV73EpWRKnmjCAnMgk1Q2E\nXX3vHV+DOAMC/5omlwSMWZ4smfNPYkfu06bdlMtvWgHRXwTTEoNAASv36dVn09KS\noOlUaWpcjZbBswmrgcOyb7oTZyPZQ/xEvgRL697NXhjFX8ICx8akO2jmxTQEN3Lv\nwl8g9JlZPZMg1OotSkqFAL18ooU3X9zKP8I8S/5GnI0O37AVDqs1tItCVn8Pjkej\nTLhnjQFFZvh6Bfj9Q2+xBnj18It9Zhlsj/YJobYCAHtPdj7m6bCTk0m0VuwnQosp\nklkH0PoqKSG6RLGdP2d/C+nnof+97HaJoQJSUieBgtE8uRXj0b8Xstnp7oL13h0i\n3U1e+/fbHQ4cM+TxbH+jT6N3b/0yGj6Rs0F0958/CZJXSoJ837xjfkYrZpv2kxy+\nsnaqfeka0agRdfGzqsy9\n=jmMo\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 292163f2066930782288932c7301ba59c8d73fe9\nparent fc1a78fcb871322e317411981af0c89ecca5c1a7\nauthor Manish Kumar Sah <143797883+manishkumar8312@users.noreply.github.com> 1755800262 +0530\ncommitter GitHub <noreply@github.com> 1755800262 +0530\n\nUpdate README.md",
+        "verified_at": "2025-08-21T18:17:43Z"
+      }
+    },
+    "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/f0d757ef5f8c9e9e7c812e75ea3dd9bb7b283695",
+    "html_url": "https://github.com/manishkumar8312/QuickStay/commit/f0d757ef5f8c9e9e7c812e75ea3dd9bb7b283695",
+    "comments_url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/f0d757ef5f8c9e9e7c812e75ea3dd9bb7b283695/comments",
+    "author": {
+      "login": "manishkumar8312",
+      "id": 143797883,
+      "node_id": "U_kgDOCJIuew",
+      "avatar_url": "https://avatars.githubusercontent.com/u/143797883?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/manishkumar8312",
+      "html_url": "https://github.com/manishkumar8312",
+      "followers_url": "https://api.github.com/users/manishkumar8312/followers",
+      "following_url": "https://api.github.com/users/manishkumar8312/following{/other_user}",
+      "gists_url": "https://api.github.com/users/manishkumar8312/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/manishkumar8312/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/manishkumar8312/subscriptions",
+      "organizations_url": "https://api.github.com/users/manishkumar8312/orgs",
+      "repos_url": "https://api.github.com/users/manishkumar8312/repos",
+      "events_url": "https://api.github.com/users/manishkumar8312/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/manishkumar8312/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "fc1a78fcb871322e317411981af0c89ecca5c1a7",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/fc1a78fcb871322e317411981af0c89ecca5c1a7",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/fc1a78fcb871322e317411981af0c89ecca5c1a7"
+      }
+    ]
+  },
+  {
+    "sha": "fc1a78fcb871322e317411981af0c89ecca5c1a7",
+    "node_id": "C_kwDOPC4tQNoAKGZjMWE3OGZjYjg3MTMyMmUzMTc0MTE5ODFhZjBjODllY2NhNWMxYTc",
+    "commit": {
+      "author": {
+        "name": "Manish Kumar Sah",
+        "email": "143797883+manishkumar8312@users.noreply.github.com",
+        "date": "2025-08-05T14:07:00Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-08-05T14:07:00Z"
+      },
+      "message": "Update README.md",
+      "tree": {
+        "sha": "292163f2066930782288932c7301ba59c8d73fe9",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/trees/292163f2066930782288932c7301ba59c8d73fe9"
+      },
+      "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/commits/fc1a78fcb871322e317411981af0c89ecca5c1a7",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJokhAECRC1aQ7uu5UhlAAAPssQALBvfzyLrQuLpby0dM9oT8r+\nA3B68jbKbm87RjAHJdKCBmTDpilrDm1L5E0097zAwHdYFgfXs5M3ggRhQ6LH4TQ1\nnAxD9UDNeFreaLCGtpFIy2A0xx1i5KrcCiTNJinVunEbO5Uk7EPaJ0NlPrQoXP1e\nKiKKUsJv/UHKZJn3YX1Rh+LqWZ5gZLqLcjWx1UI7piKneeP8XWifwa+ZWRQY2kgN\nN3c8U6IOKnqsV2fkJtAnB60YqkPWO5QSZ6bN+/8mRy1HHRL1iDstTRcsNxxbcpqP\na+dU3nfllCSgoCELuEDZ7pC+aPhgvrQ6Xa8YVhM9MaAKt2LTGaTJyQjss/wmYe74\nC+xtUmT0M56Yr2VgqEmJCRtVxXLMZGDJRFmxrLd7aw8R36j+4cv69lHvpyegPv9e\ndiqj05LIYrMYFcYdQGzV7n4M8fWIzVMt/dujlWvqCiBOfC8xnZiDAUHHLc0GjoBg\nhSpD6bqZL8ACemH/lwT0wVAQPM6Idd4/4/nbz0cJwY5qgvHg8wKPuIFZS0TY6ckb\nmwyV5bS3d7CIa02bh4IMMLHH1LaVedpBRec1QkEvssL6Z5UJ8hfG830/Ln51tT5f\nW6z7LH/v+UrZr4TPM/deOVhvCFGkge8sF8Te8MJS3wWOAq6QUBB6cB8jjN4uNOtb\nnLdO1jucOh5Zgl1gUTLK\n=lfa3\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 292163f2066930782288932c7301ba59c8d73fe9\nparent fc399c993f7242d0c79ba3ca118dc4f4bddcb63b\nauthor Manish Kumar Sah <143797883+manishkumar8312@users.noreply.github.com> 1754402820 +0530\ncommitter GitHub <noreply@github.com> 1754402820 +0530\n\nUpdate README.md",
+        "verified_at": "2025-08-05T14:07:00Z"
+      }
+    },
+    "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/fc1a78fcb871322e317411981af0c89ecca5c1a7",
+    "html_url": "https://github.com/manishkumar8312/QuickStay/commit/fc1a78fcb871322e317411981af0c89ecca5c1a7",
+    "comments_url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/fc1a78fcb871322e317411981af0c89ecca5c1a7/comments",
+    "author": {
+      "login": "manishkumar8312",
+      "id": 143797883,
+      "node_id": "U_kgDOCJIuew",
+      "avatar_url": "https://avatars.githubusercontent.com/u/143797883?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/manishkumar8312",
+      "html_url": "https://github.com/manishkumar8312",
+      "followers_url": "https://api.github.com/users/manishkumar8312/followers",
+      "following_url": "https://api.github.com/users/manishkumar8312/following{/other_user}",
+      "gists_url": "https://api.github.com/users/manishkumar8312/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/manishkumar8312/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/manishkumar8312/subscriptions",
+      "organizations_url": "https://api.github.com/users/manishkumar8312/orgs",
+      "repos_url": "https://api.github.com/users/manishkumar8312/repos",
+      "events_url": "https://api.github.com/users/manishkumar8312/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/manishkumar8312/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "fc399c993f7242d0c79ba3ca118dc4f4bddcb63b",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/fc399c993f7242d0c79ba3ca118dc4f4bddcb63b",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/fc399c993f7242d0c79ba3ca118dc4f4bddcb63b"
+      }
+    ]
+  },
+  {
+    "sha": "fc399c993f7242d0c79ba3ca118dc4f4bddcb63b",
+    "node_id": "C_kwDOPC4tQNoAKGZjMzk5Yzk5M2Y3MjQyZDBjNzliYTNjYTExOGRjNGY0YmRkY2I2M2I",
+    "commit": {
+      "author": {
+        "name": "Manish Kumar Sah",
+        "email": "143797883+manishkumar8312@users.noreply.github.com",
+        "date": "2025-07-30T19:08:06Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-07-30T19:08:06Z"
+      },
+      "message": "Merge pull request #22 from gouravKJ/add-global-error-handlers\n\nAdded 404 and global error handling middleware",
+      "tree": {
+        "sha": "292163f2066930782288932c7301ba59c8d73fe9",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/trees/292163f2066930782288932c7301ba59c8d73fe9"
+      },
+      "url": "https://api.github.com/repos/manishkumar8312/QuickStay/git/commits/fc399c993f7242d0c79ba3ca118dc4f4bddcb63b",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoim2WCRC1aQ7uu5UhlAAAsHYQACX5XxTv9kMh9DaYOpqgenCv\ngUmZj1OU2g6AKTbMxRRdeqGiCagMwRyBUgUF1hLD4uAdK4aW3oMpkEOoL5kRxlrm\nT1zogzDN/giKdupGCEUUG1r2W11DV7rJkeQl7iphnd/LnfYwcy5UVU2agnwExNla\nuHDeMYubAdtOo7sMZmzIFai6LU7x8A7dIpNAXyGBKMtwWh8sh4iati1mIAHq2WA+\nvhdfv3G9Kxgtwg4xDT7Pah9/hFpVyAbK/J0QHYdE5CxE/gZH8BpAsdTQdkH2DS5y\nRb3+xhYckFCAbeyfe3Wyyw/YmYutzdV9LnfKrb7diiV9SlOFUooMah3eRZGdx9qh\n9ASFiTMpvyV8pnkcONxmfv7XfnZF7kxEq2ix7SrPLL47oor2KDJ1zNJIuBRjSgzy\nczu7ymfbTKTMs4RF4ndGWdDlgtW497QWqQdkn40aqMgLzng3nqwOpeYxp6ZwwCNg\nX9CowBbSp3Kp5eBOdRuw1YFQigaY/O3E2w9JCYir6fHPacNkjsrFiJeC4JYryfWV\niNo4vhcBBaIulJ/5BP/6G7xmYyK6Q5+nBdUePOVFVtoSlqAASF2TWqhdBiBMz9P0\nS4rUEyUaMuNDLLnX3akPo3d/tzXlrfMWeYpk8seleBmDLe9WXF6D+CTfEY1M+Ygy\nVfi6IIUgDBUjXbJtzF2d\n=ER5k\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 292163f2066930782288932c7301ba59c8d73fe9\nparent 34389729875e8251b6e301bc793293d5581b8e7d\nparent d7287c0c80af29993e8ad8c6df7c6d692a24c32e\nauthor Manish Kumar Sah <143797883+manishkumar8312@users.noreply.github.com> 1753902486 +0530\ncommitter GitHub <noreply@github.com> 1753902486 +0530\n\nMerge pull request #22 from gouravKJ/add-global-error-handlers\n\nAdded 404 and global error handling middleware",
+        "verified_at": "2025-07-30T19:08:06Z"
+      }
+    },
+    "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/fc399c993f7242d0c79ba3ca118dc4f4bddcb63b",
+    "html_url": "https://github.com/manishkumar8312/QuickStay/commit/fc399c993f7242d0c79ba3ca118dc4f4bddcb63b",
+    "comments_url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/fc399c993f7242d0c79ba3ca118dc4f4bddcb63b/comments",
+    "author": {
+      "login": "manishkumar8312",
+      "id": 143797883,
+      "node_id": "U_kgDOCJIuew",
+      "avatar_url": "https://avatars.githubusercontent.com/u/143797883?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/manishkumar8312",
+      "html_url": "https://github.com/manishkumar8312",
+      "followers_url": "https://api.github.com/users/manishkumar8312/followers",
+      "following_url": "https://api.github.com/users/manishkumar8312/following{/other_user}",
+      "gists_url": "https://api.github.com/users/manishkumar8312/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/manishkumar8312/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/manishkumar8312/subscriptions",
+      "organizations_url": "https://api.github.com/users/manishkumar8312/orgs",
+      "repos_url": "https://api.github.com/users/manishkumar8312/repos",
+      "events_url": "https://api.github.com/users/manishkumar8312/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/manishkumar8312/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "34389729875e8251b6e301bc793293d5581b8e7d",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/34389729875e8251b6e301bc793293d5581b8e7d",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/34389729875e8251b6e301bc793293d5581b8e7d"
+      },
+      {
+        "sha": "d7287c0c80af29993e8ad8c6df7c6d692a24c32e",
+        "url": "https://api.github.com/repos/manishkumar8312/QuickStay/commits/d7287c0c80af29993e8ad8c6df7c6d692a24c32e",
+        "html_url": "https://github.com/manishkumar8312/QuickStay/commit/d7287c0c80af29993e8ad8c6df7c6d692a24c32e"
+      }
+    ]
+  }
+]
