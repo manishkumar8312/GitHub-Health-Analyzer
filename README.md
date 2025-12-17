@@ -1,8 +1,11 @@
 # GitHub Health Analyzer
 
-GitHub Health Analyzer is a Python-based project that analyzes the overall health of a GitHub repository by fetching repository data, commits, and issues, and then generating insightful visual reports in the form of interactive HTML charts.
+![Python](https://img.shields.io/badge/Python-3.9%2B-blue)
+![GitHub](https://img.shields.io/badge/GitHub-API-black)
+![License](https://img.shields.io/badge/License-MIT-green)
+![Status](https://img.shields.io/badge/Project-Completed-success)
 
-This project helps developers, teams, and open-source contributors quickly understand repository activity, contribution patterns, and issue distribution.
+GitHub Health Analyzer is a Python-based project that analyzes the overall health of a GitHub repository by fetching repository data, commits, and issues, and then generating insightful visual reports in the form of interactive HTML charts.
 
 ---
 
@@ -60,68 +63,22 @@ GitHub-Health-Analyzer/
 ## Requirements
 
 * Python 3.9 or higher
-* GitHub Personal Access Token (to avoid API rate limits)
-
----
-
-## Installation
-
-```bash
-git clone https://github.com/your-username/GitHub-Health-Analyzer.git
-cd GitHub-Health-Analyzer
-pip install -r requirements.txt
-```
+* GitHub Personal Access Token
 
 ---
 
 ## Usage
 
-1. Configure your GitHub token inside the project (environment variable or config file).
-2. Run the data fetch script:
-
-   ```bash
-   python fetch_data.py
-   ```
-3. Analyze the data:
-
-   ```bash
-   python analyze_data.py
-   ```
-4. Generate the dashboard and charts:
-
-   ```bash
-   python dashboard.py
-   ```
-5. Open the generated HTML files from `output/charts/` in your browser.
-
----
-
-## Output
-
-* `commit_history.html` – Visual representation of commits over time
-* `issue_distribution.html` – Open vs closed issue analysis
-* `repo_metrics.html` – Overall repository statistics
-
----
-
-## Use Cases
-
-* Repository health assessment
-* Open-source project analysis
-* Developer productivity insights
-* DevOps and engineering analytics projects
-
----
-
-## Future Improvements
-
-* Contributor-level analysis
-* Pull request analytics
-* CI/CD activity insights
-* Web-based dashboard using Streamlit or Flask
+```bash
+python fetch_data.py
+python analyze_data.py
+python dashboard.py
+```
 
 ---
 
 ## License
 
-This project is open-source and available under the MIT License.
+MIT License
+
+---
