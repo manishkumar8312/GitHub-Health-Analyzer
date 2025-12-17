@@ -3,8 +3,8 @@
 ![GitHub](https://img.shields.io/badge/GitHub-API-black)
 ![License](https://img.shields.io/badge/License-MIT-green)
 ![Status](https://img.shields.io/badge/Project-Completed-success)
-GitHub Health Analyzer is a Python-based project that analyzes the overall health of a GitHub repository by fetching repository data, commits, and issues, and then generating insightful visual reports in the form of interactive HTML charts.
 
+GitHub Health Analyzer is a Python-based project that analyzes the overall health of a GitHub repository by fetching repository data, commits, and issues, and then generating insightful visual reports in the form of interactive HTML charts.
 This project helps developers, teams, and open-source contributors quickly understand repository activity, contribution patterns, and issue distribution.
 
 ---
